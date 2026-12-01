@@ -1,0 +1,34 @@
+nombre: Na Conta da Bola
+slug: nacontadabola
+sitio: "@nacontadabola"
+idioma: pt-BR
+idiomas: [pt-BR]
+tagline: {pt-BR: "Futebol brasileiro em números."}
+cta: {pt-BR: "Siga @nacontadabola"}
+colores:
+  primario: "#1E9E5A"
+  secundario: "#FFD23F"
+  acento: "#FFD23F"
+  tinta: "#0B1F17"
+  fondo_oscuro: "#06150F"
+  fondo_oscuro_2: "#0E3B2C"
+  fondo_claro: "#F5F2E8"
+  fondo_claro_2: "#EAE4D2"
+  degradado: ["#0E3B2C", "#1E9E5A"]
+fuentes:
+  titulos: {familia: Bricolage Grotesque, tracking: -0.03em, archivos: {"400 800": fonts/BricolageGrotesque.woff2}}
+  texto: {familia: Inter, archivos: {"400 800": fonts/Inter.woff2}}
+logo:
+  icono: assets/icone.svg
+  icono_escala: 1.0
+  separacion: 0.18
+  palabra: {texto: "na conta da bola", peso: 800, tracking: -0.03em, color_oscuro: "#FFFFFF", color_claro: "#0B1F17"}
+reglas:
+  prohibidas: []
+  permitir_guiones: false
+  permitir_emoji: false
+  hechos_verificados:
+    - "Dados de terceiros sempre com fonte na tela (ex.: UFMG)."
+  cuidado:
+    - "Sem escudos, fotos de jogadores ou imagens de jogos."
+    - "Todo número precisa de fonte publicada e conferida."
