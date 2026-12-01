@@ -1,0 +1,56 @@
+# Na Conta da Bola #01: Quem cai? (ultima rodada do Brasileirao 2026, 2/12)
+name: quem-cai
+duration: 62
+fps: 30
+bpm: 120                 # 1 tempo = 0,5 s; 1 compasso = 2 s
+cover: 5.0
+
+scenes:
+  - {id: gancho,  bars: [0, 3],   bg: escuro}
+  - {id: cairam,  bars: [3, 6],   bg: escuro}
+  - {id: chances, bars: [6, 16],  bg: marca}
+  - {id: precisa, bars: [16, 23], bg: escuro}
+  - {id: grenal,  bars: [23, 28], bg: marca}
+  - {id: final,   bars: [28, 31], bg: claro}
+
+events:
+  g_kicker: "8th 1"
+  g_times: "beat 1"
+  g_vagas: "beat 3"
+  g_quem: "bar 1 + beat 2"
+  c_title: "cairam.start + 0.25"
+  c_cards: ["bar 3 + beat 2", "bar 3 + beat 3"]
+  c_faltam: "bar 5"
+  ch_title: "chances.start + 0.25"
+  ch_rows: ["bar 7", "bar 8 + beat 2", "bar 10", "bar 11 + beat 2", "bar 13"]
+  p_title: "precisa.start + 0.25"
+  p_rows: ["bar 17", "bar 18", "bar 19", "bar 20", "bar 21"]
+  gn_intro: "grenal.start + 0.25"
+  gn_num: "bar 24"
+  gn_txt: "bar 24 + beat 3"
+  gn_fact: "bar 26"
+  gn_src: "bar 26 + beat 2"
+  f_logo: "final.start + 0.25"
+  f_q: "bar 29"
+  f_cta: "bar 29 + beat 2"
+  f_handle: "bar 30"
+
+words: []
+
+data:
+  rodada: "ÚLTIMA RODADA · QUARTA, 2/12 · 21H30"
+  rebaixados: ["Remo", "Chapecoense"]
+  chances:
+    - {time: "Internacional", pts: "41 pts", jogo: "x Cruzeiro, fora", pct: 88.8, txt: "88,8%"}
+    - {time: "Grêmio", pts: "41 pts", jogo: "x Mirassol, em casa", pct: 66.4, txt: "66,4%"}
+    - {time: "Botafogo", pts: "43 pts", jogo: "x Santos, fora", pct: 35.2, txt: "35,2%"}
+    - {time: "Mirassol", pts: "44 pts", jogo: "x Grêmio, fora", pct: 9.5, txt: "9,5%"}
+    - {time: "Corinthians", pts: "44 pts", jogo: "x Remo, fora", pct: 0.02, txt: "0,02%"}
+  precisa:
+    - {time: "Inter", jogo: "x Cruzeiro", need: "Sem vitória, cai."}
+    - {time: "Grêmio", jogo: "x Mirassol", need: "Vencer e torcer."}
+    - {time: "Botafogo", jogo: "x Santos", need: "Vencer garante."}
+    - {time: "Mirassol", jogo: "x Grêmio", need: "Empate basta."}
+    - {time: "Corinthians", jogo: "x Remo", need: "Empate basta."}
+
+numeros_ok: ["2/12", "21H30", "5", "2", "41", "43", "44", "88,8%", "66,4%", "35,2%", "9,5%", "0,02%", "58,1%", "88,8", "66,4", "35,2", "9,5", "0,02", "58,1"]
