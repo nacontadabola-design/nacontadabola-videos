@@ -9,10 +9,16 @@ TikTok @nacontadabola_ · Instagram @nacontadabola · Kwai @nacontadabola (Kwai:
 - Video vertical 1080x1920, 30 fps, entre 61 e 75 s. Uma ideia por cena, texto parado 2 s ou mais. Pergunta final pedindo comentario.
 - Sem travessao nem emoji no texto do video.
 
+## Identidade dos clubes (desde 2026-12-02)
+- Nunca usar escudos nem fotos de jogadores. Cada clube aparece com o SELO de sigla + cores (`kit/projeto-modelo/scenes/05_clubes.js`: `makeClub(root, 'Grêmio', {size})`, `clubInfo(nome)`), ao lado do nome sempre que um time for citado (tabelas, cartões, comparações).
+- Use as cores do clube em barras, faixas e destaques ligados a ele (ex.: barra de porcentagem na cor do time).
+- Jogadores: nome em texto + numeros da temporada em grafico, nunca foto.
+- Clube fora da tabela do arquivo: acrescente sigla e cores conferidas antes de usar.
+
 ## Como produzir (skill video-motion)
 1. Rode `node <SKILL>/template/tools/setup.mjs` (uma vez por sessao).
 2. Copie `kit/video-marca` para `<trabalho>/.claude/video-marca` e crie o projeto com `new_project.py <pasta> --name <slug> --duration <s> --bpm 120 --blank` a partir de `<trabalho>`.
-3. Use `kit/projeto-modelo` (scenes/10_quemcai.js, roteiro.yaml, audio/make_audio.py) como molde de estilo: cartoes, contagem de numeros, fundos escuro/marca/claro, final com icone e @.
+3. Copie `kit/projeto-modelo/scenes/05_clubes.js` para o projeto e inclua no index.html antes das cenas. Use `kit/projeto-modelo` (scenes/10_quemcai.js, roteiro.yaml, audio/make_audio.py) como molde de estilo: cartoes, contagem de numeros, fundos escuro/marca/claro, final com icone e @.
 4. fps 30, render com `--workers 2 --sub 2` (a maquina tem 2 CPUs).
 5. Copie o MP4 para `videos/AAAA-MM-DD-<slug>.mp4`, commit e push na branch main.
 6. URL publica: https://raw.githubusercontent.com/nacontadabola-design/nacontadabola-videos/main/videos/<arquivo>.mp4 -> vidiq_video_upload(url) -> uploadId.
