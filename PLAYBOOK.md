@@ -23,6 +23,19 @@ TikTok @nacontadabola_ · Instagram @nacontadabola · Kwai @nacontadabola (Kwai:
 5. Copie o MP4 para `videos/AAAA-MM-DD-<slug>.mp4`, commit e push na branch main.
 6. URL publica: https://raw.githubusercontent.com/nacontadabola-design/nacontadabola-videos/main/videos/<arquivo>.mp4 -> vidiq_video_upload(url) -> uploadId.
 
+## Rotina (desde 2026-12-03)
+- DOIS videos por dia: A = dado/curiosidade/quiz atemporal (sai 12h); B = assunto quente do dia (sai 18h).
+- 8h43: a tarefa da manha produz A e B, manda os dois ao Thiago e espera o OK. Depois do OK: agenda o Instagram (publishAt 12h e 18h) e grava `fila/AAAA-MM-DD.json`.
+- 12h e 18h: a tarefa de postagem manda o video aprovado para a CAIXA DE ENTRADA do TikTok do Thiago (rascunho, para ele por musica em alta pelo app), espera 15 min e confere se ele postou. Se nao postou, publica o video original direto (configuracoes abaixo) e avisa para ele apagar o rascunho.
+
+## Formato de fila/AAAA-MM-DD.json
+{"data": "AAAA-MM-DD", "videos": [{"slot": "12h", "arquivo": "videos/....mp4", "uploadId": "...", "legenda": "...", "aprovado": true, "instagram_postId": "...", "tiktok": "pendente|caixa_de_entrada|postado_pelo_thiago|publicado_original"}, {"slot": "18h", ...}]}
+
+## Capa e gancho (regra desde 2026-12-02; o 1o video teve 67% de pulo e 7 s de media)
+- O QUADRO 0 E A CAPA: fundo amarelo da marca (#FFD23F) ou claro, texto enorme em tinta escura (#0B1F17), a pergunta ou o numero forte do video (ex.: "QUEM CAI?", "58%"), legivel em miniatura. Nada de fundo verde liso nem texto pequeno na abertura.
+- Primeiro segundo: a promessa do video (pergunta, numero chocante, polemica). Nada de data/rodada/kicker antes do gancho.
+- Uma ideia nova a cada 3 a 5 s; numero sempre maior que o texto em volta.
+
 ## Publicacao (vidIQ)
 - TikTok platformAccountId `_000rorjxIN9pVOLGGQU4Z2D9S2mCDjl2oQP`: privacyLevel PUBLIC_TO_EVERYONE, allowComment true, musicUsageConfirmed true, isAiGenerated true (escolhas do Thiago em 2026-12-01).
 - Instagram platformAccountId `29665312323105414`.
