@@ -42,14 +42,14 @@
     const v = CLUBES[n];
     return v ? { nome: n, sigla: v[0], cor1: v[1], cor2: v[2], texto: v[3] } : null;
   };
-  // Selo: retangulo arredondado na cor principal com faixa diagonal na secundaria e a sigla.
+  // Selo: retangulo arredondado na cor principal, faixa vertical na secundaria a direita e a sigla.
   window.makeClub = (parent, nome, { size = 64, x = null, y = null } = {}) => {
     const c = window.clubInfo(nome) || { sigla: String(nome).slice(0, 3).toUpperCase(), cor1: '#333', cor2: '#666', texto: '#fff' };
     const w = Math.round(size * 2.2), h = size;
     const b = L.el('div', '', parent);
     L.css(b, { position: x == null ? 'relative' : 'absolute', display: 'inline-flex', alignItems: 'center', justifyContent: 'center',
       width: `${w}px`, height: `${h}px`, borderRadius: `${Math.round(h * 0.28)}px`, overflow: 'hidden', verticalAlign: 'middle',
-      background: `linear-gradient(115deg, ${c.cor1} 0 62%, ${c.cor2} 62% 74%, ${c.cor1} 74% 100%)`,
+      background: `linear-gradient(90deg, ${c.cor1} 0 82%, ${c.cor2} 82% 88%, ${c.cor1} 88% 100%)`, paddingRight: `${Math.round(w * 0.14)}px`, boxSizing: 'border-box',
       boxShadow: '0 0 0 2px rgba(255,255,255,0.18) inset' });
     if (x != null) L.css(b, { left: `${x}px`, top: `${y}px` });
     const s = L.el('div', 'display', b, c.sigla);
