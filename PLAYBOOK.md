@@ -18,7 +18,7 @@ TikTok @nacontadabola_ · Instagram @nacontadabola · Kwai @nacontadabola (Kwai:
 ## Como produzir (skill video-motion)
 1. Rode `node <SKILL>/template/tools/setup.mjs` (uma vez por sessao).
 2. Copie `kit/video-marca` para `<trabalho>/.claude/video-marca` e crie o projeto com `new_project.py <pasta> --name <slug> --duration <s> --bpm 120 --blank` a partir de `<trabalho>`.
-3. Copie `kit/projeto-modelo/scenes/05_clubes.js` para o projeto e inclua no index.html antes das cenas. Use `kit/projeto-modelo` (scenes/10_quemcai.js, roteiro.yaml, audio/make_audio.py) como molde de estilo: cartoes, contagem de numeros, fundos escuro/marca/claro, final com icone e @.
+3. Siga o "Estilo DINAMICO". Copie `kit/projeto-modelo/scenes/05_clubes.js` para o projeto e inclua no index.html antes das cenas. Use `kit/projeto-modelo` (scenes/10_quemcai.js, roteiro.yaml, audio/make_audio.py) como molde de estilo: cartoes, contagem de numeros, fundos escuro/marca/claro, final com icone e @.
 4. fps 30, render com `--workers 2 --sub 2` (a maquina tem 2 CPUs).
 5. Copie o MP4 para `videos/AAAA-MM-DD-<slug>.mp4`, commit e push na branch main.
 6. URL publica: https://raw.githubusercontent.com/nacontadabola-design/nacontadabola-videos/main/videos/<arquivo>.mp4 -> vidiq_video_upload(url) -> uploadId.
@@ -30,6 +30,15 @@ TikTok @nacontadabola_ · Instagram @nacontadabola · Kwai @nacontadabola (Kwai:
 
 ## Formato de fila/AAAA-MM-DD.json
 {"data": "AAAA-MM-DD", "videos": [{"slot": "12h", "arquivo": "videos/....mp4", "uploadId": "...", "legenda": "...", "aprovado": true, "instagram_postId": "...", "tiktok": "pendente|caixa_de_entrada|postado_pelo_thiago|publicado_original"}, {"slot": "18h", ...}]}
+
+## Estilo DINAMICO (obrigatorio desde 2026-12-03, pedido do Thiago)
+- Molde: `kit/projeto-modelo/scenes/30_shots.js` + `roteiro-dinamico.yaml` + `audio/make_audio_dinamico.py` (quiz: `30_shots_quiz.js`, com contagem 3-2-1).
+- Tomadas CURTAS: cada cena do roteiro dura 2 a 3 s (no maximo 4 s), uma ideia por tomada, 15 a 20 tomadas por video. Nada de tabela parada por mais de 4 s.
+- Cada tomada entra em chicote (sobe com desfoque) e sai em chicote; camera com zoom continuo; numeros principais com `slam` (batem grandes, com tremida e impacto no audio em events.slams).
+- Fundos alternando a cada tomada: escuro, marca, claro, blog e painel amarelo (panel: Y) nas viradas.
+- Audio: whoosh e pop em todo corte, impacto em todo slam.
+- Primeira tomada `still: true` com painel amarelo = capa (texto enorme, numero ou pergunta).
+- Desempenho 2026-12-02: video da capa amarela (Flamengo) teve 24% assistido no IG contra 6% do video com capa verde (Gremio). Capa amarela + numero gigante e o padrao.
 
 ## Capa e gancho (regra desde 2026-12-02; o 1o video teve 67% de pulo e 7 s de media)
 - O QUADRO 0 E A CAPA: fundo amarelo da marca (#FFD23F) ou claro, texto enorme em tinta escura (#0B1F17), a pergunta ou o numero forte do video (ex.: "QUEM CAI?", "58%"), legivel em miniatura. Nada de fundo verde liso nem texto pequeno na abertura.

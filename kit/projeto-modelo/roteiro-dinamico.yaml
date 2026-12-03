@@ -1,0 +1,33 @@
+# Na Conta da Bola: Botafogo caiu por 1 ponto (versao dinamica: cortes de 2 a 3 s)
+name: bota-cai
+duration: 62
+fps: 30
+bpm: 120
+cover: 0.0
+
+scenes:
+  - {id: s01, bars: [0, 1.5],    bg: claro}
+  - {id: s02, bars: [1.5, 2.5],  bg: escuro}
+  - {id: s03, bars: [2.5, 3.5],  bg: marca}
+  - {id: s04, bars: [3.5, 4.5],  bg: escuro}
+  - {id: s05, bars: [4.5, 6],    bg: claro}
+  - {id: s06, bars: [6, 7.5],    bg: escuro}
+  - {id: s07, bars: [7.5, 9],    bg: marca}
+  - {id: s08, bars: [9, 10.5],   bg: escuro}
+  - {id: s09, bars: [10.5, 13],  bg: blog}
+  - {id: s10, bars: [13, 14.5],  bg: claro}
+  - {id: s11, bars: [14.5, 16],  bg: escuro}
+  - {id: s12, bars: [16, 17.5],  bg: marca}
+  - {id: s13, bars: [17.5, 19.5], bg: escuro}
+  - {id: s14, bars: [19.5, 21],  bg: claro}
+  - {id: s15, bars: [21, 22.5],  bg: marca}
+  - {id: s16, bars: [22.5, 26.5], bg: claro}
+  - {id: s17, bars: [26.5, 31],  bg: claro}
+
+events:
+  slams: ["s01.start + 0.05", "s05.start + 0.6", "s06.start + 0.6", "s07.start + 0.6", "s08.start + 0.35", "s10.start + 0.35", "s12.start + 0.35", "s16.start + 0.9", "s17.start + 0.3"]
+
+words: []
+data: {}
+
+numeros_ok: ["1", "2", "4", "5", "10", "21H30", "21h30", "4 x 0", "3 x 2", "1 x 0", "23h04", "43", "44", "41", "2016", "2024", "2027", "4º", "2ª", "1ª", "4", "3", "0", "38ª"]
