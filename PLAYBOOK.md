@@ -31,6 +31,13 @@ TikTok @nacontadabola_ · Instagram @nacontadabola · Kwai @nacontadabola (Kwai:
 ## Formato de fila/AAAA-MM-DD.json
 {"data": "AAAA-MM-DD", "videos": [{"slot": "12h", "arquivo": "videos/....mp4", "uploadId": "...", "legenda": "...", "aprovado": true, "instagram_postId": "...", "tiktok": "pendente|caixa_de_entrada|postado_pelo_thiago|publicado_original"}, {"slot": "18h", ...}]}
 
+## Semana de testes (2026-12-03 a 2026-12-09)
+- Objetivo do Thiago: testar CAPAS e FORMATOS para ver o que repercute. Cada video varia uma coisa e registra em analise/desempenho.csv (coluna formato: tipo de capa + formato).
+- Capas ja testadas: amarela com numero gigante (Flamengo, melhor ate agora); verde lisa (Gremio, pior); escura com FRASE entre aspas (Renato, 03/12).
+- Formatos ja testados: cenarios/probabilidades, ranking, tomadas rapidas (Botafogo), quiz com contagem 3-2-1, LINHA DO TEMPO com selos de data (molde `30_shots_linha_do_tempo.js`).
+- Proximos a testar: comparacao lado a lado (A x B), "voce sabia" com 5 fatos, mito ou verdade, top 5 em contagem regressiva.
+- O Thiago escolhe as pautas quando pedir; pautas combinadas ficam em fila/pautas.md e tem prioridade sobre a escolha automatica.
+
 ## Estilo DINAMICO (obrigatorio desde 2026-12-03, pedido do Thiago)
 - Molde: `kit/projeto-modelo/scenes/30_shots.js` + `roteiro-dinamico.yaml` + `audio/make_audio_dinamico.py` (quiz: `30_shots_quiz.js`, com contagem 3-2-1).
 - Tomadas CURTAS: cada cena do roteiro dura 2 a 3 s (no maximo 4 s), uma ideia por tomada, 15 a 20 tomadas por video. Nada de tabela parada por mais de 4 s.

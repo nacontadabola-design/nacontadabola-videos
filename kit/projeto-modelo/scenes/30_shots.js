@@ -142,7 +142,7 @@
         items.forEach(({ it }) => { if (it.slam != null) { const k = u - it.slam; if (k > 0 && k < 0.35) shake = Math.max(shake, (1 - k / 0.35) * 14); } });
         const sx = shake ? Math.sin(u * 90) * shake : 0, sy = shake ? Math.cos(u * 77) * shake * 0.6 : 0;
         const first = D.still && u < 0.05;
-        L.tf(cam, { s: 1 + 0.07 * (u / dur), x: sx, y: (first ? 0 : (1 - zin) * 260) - zout * 300 + sy, blur: first ? 0 : (1 - zin) * 10 + zout * 12, o: first ? 1 : Math.min(1, zin * 1.4) * (1 - zout) });
+        L.tf(cam, { s: 1 + 0.07 * (u / dur), x: sx, y: (first ? 0 : (1 - zin) * 260) - zout * 300 + sy, blur: first ? 0 : (1 - zin) * 10 + zout * 12, o: first ? 1 : Math.min(1, 0.35 + zin * 1.4) * (1 - 0.7 * zout) });
         if (panel) L.tf(panel, { o: 1 - zout });
         // itens: escada de 0,12 s; slams batem grandes
         items.forEach(({ it, el }, i) => {
@@ -157,9 +157,9 @@
             L.tf(el, { s: before ? 0 : 1.7 - 0.7 * Math.min(1, sp), o: before ? 0 : Math.min(1, k * 3) });
             return;
           }
-          const at = D.still ? 0 : 0.08 + i * 0.12;
+          const at = D.still ? 0 : i * 0.1;
           const p = D.still ? 1 : L.ease.outBack(L.seg(u, at, at + 0.3));
-          L.tf(el, { y: (1 - p) * 70, o: D.still ? 1 : Math.min(1, L.seg(u, at, at + 0.12)) });
+          L.tf(el, { y: (1 - p) * 70, o: D.still ? 1 : (i === 0 ? 1 : Math.min(1, L.seg(u, at, at + 0.12))) });
         });
       },
     });
