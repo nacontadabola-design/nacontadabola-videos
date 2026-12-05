@@ -32,6 +32,7 @@
     'América-MG':    ['AME', '#00843D', '#111111', '#FFFFFF'],
     'Cuiabá':        ['CUI', '#00843D', '#F7D117', '#FFFFFF'],
     'Avaí':          ['AVA', '#0057A8', '#FFFFFF', '#FFFFFF'],
+    'Paraná':        ['PAR', '#0033A0', '#E30613', '#FFFFFF'],
     'Figueirense':   ['FIG', '#111111', '#FFFFFF', '#FFFFFF'],
   };
   const ALIAS = { Inter: 'Internacional', Galo: 'Atlético-MG', Athletico: 'Athletico-PR', 'Red Bull Bragantino': 'Bragantino', Timão: 'Corinthians' };
