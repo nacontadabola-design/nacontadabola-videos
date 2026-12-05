@@ -4,10 +4,16 @@ Canal de futebol brasileiro em numeros (quiz, curiosidades, dados, estatisticas,
 TikTok @nacontadabola_ · Instagram @nacontadabola · Kwai @nacontadabola (Kwai: o Thiago posta manual).
 
 ## Regras de conteudo
-- Sem trechos de jogos, transmissoes, fotos de jogadores, escudos ou musica comercial. So motion graphics, dados e trilha sintetizada.
+- Sem trechos de jogos, transmissoes, fotos de jogadores, escudos ou musica comercial. Imagens reais = banco de imagens livre (estadio, torcida, bola, gramado), com credito ao autor na legenda.
 - Todo numero com fonte publicada e conferida (citar a fonte na tela e na legenda quando for o centro do video).
 - Video vertical 1080x1920, 30 fps, entre 61 e 75 s. Uma ideia por cena, texto parado 2 s ou mais. Pergunta final pedindo comentario.
 - Sem travessao nem emoji no texto do video.
+
+## FORMATO PADRAO: NARRADO + IMAGENS REAIS (obrigatorio desde 2026-12-05, sem excecao)
+- Pedido do Thiago: o video narrado do Botafogo (03/12) foi de longe o melhor em views e curtidas. TODO video, 12h e 18h, sai narrado e com imagens reais de fundo.
+- Estrutura: narracao do comeco ao fim (gancho na 1a frase), imagem real trocando a cada 3-4 s, tarjas/placares/numeros por cima (motion graphics so como camada), legenda queimada das falas.
+- Capa (quadro 0): imagem real escurecida + texto enorme amarelo/branco com o numero ou a pergunta.
+- Formatos antigos (quiz, ranking, lado a lado, 5 fatos, linha do tempo) continuam valendo como ROTEIRO, mas sempre narrados sobre imagens reais.
 
 ## Identidade dos clubes (desde 2026-12-02)
 - Nunca usar escudos nem fotos de jogadores. Cada clube aparece com o SELO de sigla + cores (`kit/projeto-modelo/scenes/05_clubes.js`: `makeClub(root, 'Grêmio', {size})`, `clubInfo(nome)`), ao lado do nome sempre que um time for citado (tabelas, cartões, comparações).
