@@ -34,6 +34,10 @@
     'Avaí':          ['AVA', '#0057A8', '#FFFFFF', '#FFFFFF'],
     'Paraná':        ['PAR', '#0033A0', '#E30613', '#FFFFFF'],
     'Figueirense':   ['FIG', '#111111', '#FFFFFF', '#FFFFFF'],
+    'Toluca':        ['TOL', '#D50032', '#FFFFFF', '#FFFFFF'],
+    'Mamelodi Sundowns': ['MSU', '#FFD100', '#00843D', '#0B1F17'],
+    'PSG':           ['PSG', '#004170', '#DA291C', '#FFFFFF'],
+    'Estudiantes':   ['EST', '#E30613', '#FFFFFF', '#FFFFFF'],
   };
   const ALIAS = { Inter: 'Internacional', Galo: 'Atlético-MG', Athletico: 'Athletico-PR', 'Red Bull Bragantino': 'Bragantino', Timão: 'Corinthians' };
   const bySigla = Object.fromEntries(Object.entries(CLUBES).map(([n, v]) => [v[0], n]));
