@@ -37,9 +37,11 @@
     'Toluca':        ['TOL', '#D50032', '#FFFFFF', '#FFFFFF'],
     'Mamelodi Sundowns': ['MSU', '#FFD100', '#00843D', '#0B1F17'],
     'PSG':           ['PSG', '#004170', '#DA291C', '#FFFFFF'],
+    'TP Mazembe':    ['TPM', '#111111', '#FFFFFF', '#FFFFFF'],
+    'Raja Casablanca': ['RCA', '#00853F', '#FFFFFF', '#FFFFFF'],
     'Estudiantes':   ['EST', '#E30613', '#FFFFFF', '#FFFFFF'],
   };
-  const ALIAS = { Inter: 'Internacional', Galo: 'Atlético-MG', Athletico: 'Athletico-PR', 'Red Bull Bragantino': 'Bragantino', Timão: 'Corinthians' };
+  const ALIAS = { Inter: 'Internacional', Galo: 'Atlético-MG', Athletico: 'Athletico-PR', 'Red Bull Bragantino': 'Bragantino', Timão: 'Corinthians', Mazembe: 'TP Mazembe', Raja: 'Raja Casablanca', Sundowns: 'Mamelodi Sundowns' };
   const bySigla = Object.fromEntries(Object.entries(CLUBES).map(([n, v]) => [v[0], n]));
   window.CLUBES = CLUBES;
   window.clubInfo = (nome) => {
