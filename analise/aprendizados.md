@@ -1,5 +1,44 @@
 # Aprendizados do canal (atualizado toda segunda)
 
+## Semana 2 (2026-12-07 a 2026-12-13), analise de 2026-12-14
+Fontes: Windsor.ai (posts e conta TikTok e Instagram). vidIQ sem creditos: analytics e busca de outliers do nicho NAO rodaram.
+
+### O fato da semana: ZERO posts
+- Ultimo post nas redes: 04/12. Desde 05/12, 20 videos prontos (05 a 13/12) ficaram "aguardando OK" e nenhum foi ao ar. Mais 2 de hoje (14/12) estao na mesma fila.
+- TikTok na semana: 11 views no total (5, 5, 0, 0, 0, 1, 0), 0 curtida, 0 seguidor novo. Instagram: alcance 0 todos os dias desde 06/12.
+- Nao ha como comparar temas/formatos novos (narrado Kokoro, quiz 4 perguntas, 'marca o amigo', capa clara '3 DE 3' etc.): nada disso foi testado com publico.
+
+### Acumulado (6 videos TikTok, 7 Reels, todos de 01 a 04/12)
+- TikTok: 1.563 views (media 260; 312 sem o 1o video), 35 curtidas, 2 comentarios, 0 compartilhamento. Por mil views: 22,4 curtidas, 1,3 comentario, 0 compartilhamento. Tempo medio ponderado 4,6 s.
+- Instagram: 188 views (media 27), 1 curtida, 0 comentario, 0 compartilhamento. 1 seguidor.
+- Monetizacao TikTok (10 mil seguidores e 100 mil views em 30 dias): 2 seguidores (0,02%); ~2.000 views nos ultimos 30 dias (2%), e essas views vao "saindo" da janela de 30 dias a partir de 02/01 se nada for postado.
+- Ranking segue o mesmo da semana 1: Botafogo narrado com imagem real (687 views, 7,3 s, 32 curtidas/mil, 4 seguidores) > Gremio quente (428 views, mas 2,3 s) > ... > Renato frase (IG 100% de pulo) e Jardim x Filipe (IG 3 views, TT 3,0 s).
+
+### Conclusoes
+- O gargalo NAO e o video, e a aprovacao. Produzir 2 por dia sem publicar gasta trabalho e zera o alcance; o algoritmo do TikTok/IG pune conta parada.
+- Video quente perde o valor em 24-48 h (Palmeiras x Toluca, Sundowns, Yuri Alberto). Se nao sair no dia, vira lixo.
+- Regra proposta ao Thiago (aguardando decisao): se ele nao responder ate o horario do slot, publicar mesmo assim (ou ao menos mandar para a caixa de entrada do TikTok), ou reduzir para 1 video por dia que ele aprova em lote.
+
+### Fazer mais
+- Publicar TODO dia, no horario. Constancia vale mais que perfeicao agora.
+- Manter o que ja provou: narracao na 1a frase + imagem real + assunto quente do dia (molde Botafogo).
+- Reaproveitar os atemporais prontos e nao publicados (quiz pontos corridos 10/12, 'so 2 dos 12 grandes nunca cairam' 12/12, quiz Brasileirao 13/12, 10 Mundiais 11/12, ranking Copa do Brasil 08/12, Maracana 06/12): sao estoque para os slots de 12h assim que houver OK.
+### Parar
+- Produzir video quente que nao vai sair no dia (descartar o quente parado ha mais de 24 h; nao reprisar).
+- Video so com motion graphics sem imagem real: os narrados de 08 a 14/12 voltaram a "motion graphics sem imagem real", contra a regra de 05/12. Voltar ao b-roll real.
+
+### Pautas para a semana de 2026-12-14
+- Final do Intercontinental Sundowns x PSG (qua 16/12 13h): pos-jogo em numeros no mesmo dia; gancho "o time que eliminou o Palmeiras".
+- Caso Yuri Alberto x Corinthians: desdobramentos (destino, valores), em numeros, so se houver fato novo.
+- Novo tecnico do Flamengo / Joaquin Papa: primeiros numeros quando assumir.
+- Mercado da bola da janela: maiores contratacoes em valor (fonte conferida).
+- Retrospectiva 2026 em numeros (artilheiro, maior goleada, maior publico) para a semana do Natal.
+
+### Ferramentas
+- vidIQ: creditos ZERADOS de novo em 14/12 (analytics, outliers e narracao/compose pelo vidIQ falham). Windsor.ai cobre todas as metricas de post e conta.
+- Windsor IG: conta `17841454240667530`; TikTok: `_000rHewopTf6I0GJXKgkVu4V1wGmjxg402U`.
+- desempenho.csv: linha de 14/12 18h tinha virgulas sem aspas no formato (quebrava o CSV); corrigido.
+
 ## Nicho (analise inicial, 2026-12-01)
 - Formatos que estouram no nicho: motion graphics com dados e cenarios (se-entao), rankings, comparacoes entre clubes, pergunta final para comentarios.
 - Assuntos quentes rendem mais: rebaixamento, titulo, mercado da bola, rivalidades.
