@@ -15,6 +15,16 @@ TikTok @nacontadabola_ · Instagram @nacontadabola · Kwai @nacontadabola (Kwai:
 - Capa (quadro 0): imagem real escurecida + texto enorme amarelo/branco com o numero ou a pergunta.
 - Formatos antigos (quiz, ranking, lado a lado, 5 fatos, linha do tempo) continuam valendo como ROTEIRO, mas sempre narrados sobre imagens reais.
 
+## Publicacao automatica (desde 2026-12-15, pedido do Thiago)
+- O Thiago pediu: "poste todos os dias independente de aprovacao". NAO pedir OK. A tarefa da manha produz e AGENDA os dois videos (Instagram + TikTok direto, 12h e 18h) e manda a ele os videos e as legendas para o Kwai.
+- A unica trava e de qualidade: video com numero nao confirmado em fonte ou defeito visual nao sai; avisar o motivo.
+- Ficar sem postar zerou o alcance (07-14/12 nada saiu por falta de OK). Constancia vem primeiro.
+
+## Banco de imagens reais
+- Pasta `assets/broll/` (clipes e fotos livres do Pexels/Pixabay: estadio, torcida, bola, gramado, rede, vestiario, treino), com `assets/broll/creditos.csv` (arquivo, autor, fonte). Credite os autores usados na legenda.
+- Voz: Kokoro local `pm_alex` (escolha do Thiago em 05/12).
+- Enquanto `assets/broll/` nao tiver clipes, use motion graphics de fundo e diga isso na mensagem do dia.
+
 ## Identidade dos clubes (desde 2026-12-02)
 - Nunca usar escudos nem fotos de jogadores. Cada clube aparece com o SELO de sigla + cores (`kit/projeto-modelo/scenes/05_clubes.js`: `makeClub(root, 'Grêmio', {size})`, `clubInfo(nome)`), ao lado do nome sempre que um time for citado (tabelas, cartões, comparações).
 - Use as cores do clube em barras, faixas e destaques ligados a ele (ex.: barra de porcentagem na cor do time).
