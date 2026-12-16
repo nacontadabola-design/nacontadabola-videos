@@ -35,9 +35,13 @@
     "tiktok": "b1fd3d97-698d-4832-84fd-aa20bd7b01f3"
    },
    "publishAt": "2026-12-16T18:00:00-03:00",
-   "tiktok": "agendado",
-   "instagram": "agendado",
-   "observacao": "Sem imagens reais: assets/broll vazio e Pexels/Pixabay/Wikimedia bloqueados na rede da sessao (403); creditos vidIQ zerados; fundo em motion graphics (regra do PLAYBOOK)."
+   "tiktok": "publicado",
+   "instagram": "publicado",
+   "observacao": "Sem imagens reais: assets/broll vazio e Pexels/Pixabay/Wikimedia bloqueados na rede da sessao (403); creditos vidIQ zerados; fundo em motion graphics (regra do PLAYBOOK).",
+   "links": {
+    "tiktok": "https://www.tiktok.com/@nacontadabola_/video/7720010292393987329",
+    "instagram": "https://www.instagram.com/reel/DhBhmxKhtRK/"
+   }
   }
  ]
 }
