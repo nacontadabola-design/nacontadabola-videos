@@ -1,0 +1,39 @@
+{
+ "data": "2026-12-17",
+ "videos": [
+  {
+   "slot": "12h",
+   "arquivo": "videos/2026-12-17-grandes-que-cairam.mp4",
+   "uploadId": "1a18e9b1-c603-4df6-90c2-f04fe97c3165",
+   "legenda": "Só 2 dos 12 grandes nunca caíram para a Série B: Flamengo e São Paulo. Botafogo e Vasco caíram 4 vezes; Grêmio, 3; Inter e Palmeiras, 2; Atlético-MG, Corinthians, Cruzeiro, Fluminense e Santos, 1 cada.\nE o seu time, já caiu? Comenta aí e marca o amigo que vive zoando.\nFontes: Revista Oeste e O Povo. Arte: Na Conta da Bola.\n#brasileirao #serieb #futebolbrasileiro #rebaixamento #botafogo #vasco",
+   "aprovado": "automatico",
+   "instagram_postId": "e8d23534-b971-40ab-9ccc-1902c82ef4b1",
+   "postId": "e8d23534-b971-40ab-9ccc-1902c82ef4b1",
+   "publicationIds": {
+    "instagram": "e9ec5bf4-c0cd-484d-85a2-2e756701eb2a",
+    "tiktok": "e7de9a3f-39b2-4765-a230-1aca9030fdd6"
+   },
+   "publishAt": "2026-12-17T12:00:00-03:00",
+   "tiktok": "agendado",
+   "instagram": "agendado",
+   "observacao": "Reaproveita a pauta de 12/12 (nunca publicada), refeita e reconferida; frase 'a lista mudou' corrigida. Sem imagens reais: assets/broll vazio e Pexels/Pixabay/Wikimedia/Unsplash bloqueados na rede da sessao (403); fundo em motion graphics (regra do PLAYBOOK)."
+  },
+  {
+   "slot": "18h",
+   "arquivo": "videos/2026-12-17-jorginho-doping.mp4",
+   "uploadId": "7ab9daeb-b192-486f-a324-9cf0f2e7a1f3",
+   "legenda": "Jorginho fora por 4 meses. Em 16/12, a Comissão Disciplinar da Conmebol suspendeu o volante do Flamengo por doping: um diurético, detectado em exame antes da semifinal da Libertadores contra o Estudiantes. A pena máxima chegava a 4 anos; a defesa alega contaminação cruzada e ainda cabe recurso. Ele desfalca o Flamengo na Supercopa contra o Palmeiras, no Carioca e no início do Brasileirão 2027.\n4 meses foi pouco ou muito? Comenta aí e marca o flamenguista.\nFontes: Lance!, Placar, Terra e SpaceMoney. Arte: Na Conta da Bola.\n#flamengo #jorginho #mengao #futebolbrasileiro #conmebol",
+   "aprovado": "automatico",
+   "instagram_postId": "be4b60e0-f244-465f-8edb-ff46ce066ede",
+   "postId": "be4b60e0-f244-465f-8edb-ff46ce066ede",
+   "publicationIds": {
+    "instagram": "bfd735fd-54e2-45c4-9e75-a90485350d93",
+    "tiktok": "751724b1-8c9c-4957-a16d-1c4e8f93e448"
+   },
+   "publishAt": "2026-12-17T18:00:00-03:00",
+   "tiktok": "agendado",
+   "instagram": "agendado",
+   "observacao": "Data de volta de Jorginho fora do video (fontes divergem: 'fim de marco' x 4 meses). Sem imagens reais: assets/broll vazio e Pexels/Pixabay/Wikimedia/Unsplash bloqueados na rede da sessao (403); fundo em motion graphics (regra do PLAYBOOK)."
+  }
+ ]
+}
