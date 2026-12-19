@@ -1,0 +1,39 @@
+{
+ "data": "2026-12-19",
+ "videos": [
+  {
+   "slot": "12h",
+   "arquivo": "videos/2026-12-19-maiores-torcidas.mp4",
+   "uploadId": "1cbaddd7-e867-4421-9dcb-e664fe2d23e2",
+   "legenda": "22% dos brasileiros torcem para o Flamengo, segundo o Datafolha de 2026. Depois vêm Corinthians (14%), Palmeiras (7%), São Paulo (6%) e Cruzeiro (4%). E outros 22% não torcem para nenhum time.\nE o seu time, onde ficou? Comenta aí e marca o amigo rival.\nFonte: Datafolha (2.004 entrevistas em 139 municípios, 22 e 23/07/2026), via Exame, Diário do Rio e Tribuna de Jundiaí. Arte: Na Conta da Bola.\n#flamengo #corinthians #palmeiras #futebolbrasileiro #torcida #datafolha",
+   "aprovado": "automatico",
+   "instagram_postId": "d27ea1f3-6bd7-4dec-8c25-d413ec9bbeb1",
+   "postId": "d27ea1f3-6bd7-4dec-8c25-d413ec9bbeb1",
+   "publicationIds": {
+    "instagram": "6d6f8eab-e61d-4937-9f42-655c8b5fe3bb",
+    "tiktok": "67ca9ee9-2b0c-4b06-b32c-286caccdb9aa"
+   },
+   "publishAt": "2026-12-19T12:00:00-03:00",
+   "tiktok": "agendado",
+   "instagram": "agendado",
+   "observacao": "Datafolha campo 22-23/07/2026, 2.004 entrevistas, 139 municipios, margem 2 pontos; FLA 22, COR 14, PAL 7, SAO 6, CRU 4; nenhum time 22; FLA 2024 19, 1993 17; Sudeste COR 20; Sul GRE 20 INT 15; Norte/C-Oeste FLA 34 (Exame, Diario do Rio, Tribuna de Jundiai, O Globo 01/08/2026). Sem imagens reais: assets/broll vazio; Pexels/Pixabay/Wikimedia/Unsplash bloqueados na rede da sessao (403) e o download do b-roll importado pelo vidIQ foi barrado pelo modo automatico. Fundo em motion graphics (regra do PLAYBOOK)."
+  },
+  {
+   "slot": "18h",
+   "arquivo": "videos/2026-12-19-brasileirao-2027-regras.mp4",
+   "uploadId": "8c57e542-7a5c-46e5-bfe7-5544759dfadb",
+   "legenda": "Acabou o limite de 12 jogos: no Brasileirão 2027, o jogador pode trocar de clube dentro da Série A sem teto de partidas (antes de 2026 eram 6), respeitando o máximo de 2 clubes na mesma edição. Cada clube inscreve até 50 atletas: 30 na lista A (acima de 23 anos) e 20 na lista B. E o limite de estrangeiros por jogo cai de 9 para 8, até chegar a 5 em 2030.\nIsso ajuda ou atrapalha o seu time? Comenta aí.\nFontes: CBF, Máquina do Esporte, Flashscore e Times Brasil. Arte: Na Conta da Bola.\n#brasileirao #brasileirao2027 #cbf #mercadodabola #futebolbrasileiro",
+   "aprovado": "automatico",
+   "instagram_postId": "0729fc48-d6da-444d-b33c-113fd2d05ab6",
+   "postId": "0729fc48-d6da-444d-b33c-113fd2d05ab6",
+   "publicationIds": {
+    "instagram": "d61e010c-2ca8-4311-bab8-fe9352020f8a",
+    "tiktok": "aef1f3b1-2683-4f5f-9f63-6cdd5b988725"
+   },
+   "publishAt": "2026-12-19T18:00:00-03:00",
+   "tiktok": "agendado",
+   "instagram": "agendado",
+   "observacao": "Regulamento Serie A 2027 (CBF 14/12/2026; Maquina do Esporte, Tribuna de Jundiai, SpaceMoney 15/12; Flashscore): fim do teto de 12 jogos (era 6 antes de 2026), max 2 clubes na edicao, lista A 30 (+23) e B 20, inscricao ate vespera da 30a rodada; estrangeiros 9->8 em 2027 e 5 em 2030, 3 em 2013, lista B 25 em 2030, sub-23 13,8% dos minutos em 2026 (Times Brasil 21/09/2026). Desempate ficou fora (fontes divergem). Sem imagens reais: assets/broll vazio; Pexels/Pixabay/Wikimedia/Unsplash bloqueados na rede da sessao (403) e o download do b-roll importado pelo vidIQ foi barrado pelo modo automatico. Fundo em motion graphics (regra do PLAYBOOK)."
+  }
+ ]
+}
