@@ -1,5 +1,58 @@
 # Aprendizados do canal (atualizado toda segunda)
 
+## Semana 3 (2026-12-14 a 2026-12-20), analise de 2026-12-21
+Fontes: vidIQ (posts TikTok e Reels IG, conta IG, outliers do nicho) + Windsor.ai (tempo medio, novos seguidores e total de seguidores do TikTok; o vidIQ ainda nao libera estatistica de conta do TikTok).
+Primeira semana com publicacao automatica: 12 videos, todos no ar no horario (15 a 20/12, 12h e 18h, TT + IG). Todos narrados (Kokoro), mas SEM imagem real (bancos de imagem bloqueados na rede da sessao).
+
+### Numeros da semana
+- TikTok: 2.097 views (media 175 por video; a semana sozinha superou o acumulado de 01 a 13/12, que era 1.564), 41 curtidas, 3 comentarios, 2 compartilhamentos. Por mil views: 19,6 curtidas, 1,4 comentario, 1,0 compartilhamento (primeiros compartilhamentos do canal). Tempo medio ponderado 5,7 s (~8% de um video de 67 s).
+- Instagram: 673 views nos Reels (media 56), 12 curtidas, 0 comentario, 0 compartilhamento. Conta: 658 views e alcance de 515 contas na semana (era 0 na semana anterior). Tempo medio ponderado ~10 s.
+- Seguidores: TikTok 2 -> 3 (+1 liquido; os videos trouxeram 3 novos, 2 sairam). Instagram 1 (sem mudanca).
+- Monetizacao TikTok (Creator Rewards: 10 mil seguidores + 100 mil views em 30 dias): 3 seguidores (0,03%); ~3.660 views nos ultimos 30 dias (3,7%). No ritmo atual (~2.100 por semana) a janela de 30 dias fica em ~9 mil views: a meta exige ~11x mais alcance por video.
+
+### Melhores e piores
+- 1o: Cruzeiro 2003, unico com 100 pontos (15/12 12h). TT 455 views, 6,7 s, 33 curtidas/mil, os 2 unicos compartilhamentos da semana. Recorde historico + numero redondo gigante + 'marca o cruzeirense'.
+- 2o: Ranking dos campeoes, Palmeiras 12 x Flamengo 10 (16/12 12h). TT 263 views, 8,0 s; IG 151 views com 24% assistido e 45% de pulo (melhor Reel do canal ate hoje). Rivalidade dos dois maiores + placar na capa.
+- Destaque: Lucas Barbosa no Palmeiras (20/12 18h): 299 views em menos de 24 h, 2 seguidores novos (o que mais trouxe seguidor). Mercado de clube grande funciona.
+- Pior: Jorginho suspenso por doping (17/12 18h): TT 77 views, 1,2 s de tempo medio (todo mundo pulou), 0 curtida; IG 10 views. Viveros/CSKA (15/12 18h) quase igual: 74 views, 2,6 s, 0 curtida; IG 3 views. Palmeiras R$ 442 mi em vendas (18/12 18h): 1,7 s.
+- Caso Yuri Alberto (16/12 18h) teve a MAIOR retencao do TikTok (12,7 s, 5,5% assistiram ate o fim), mas so 158 views: historia em capitulos segura quem chega.
+
+### Conclusoes
+- Inverteu em relacao a semana 1: o slot 12h (atemporal) rendeu mais que o 18h (quente). TT 212 x 137 views por video; IG 79 x 34. Noticia "pequena" (doping de 4 meses, orcamento, negocio que melou) nao distribui. O quente so vale quando e de clube grande com debate (rebaixamento, titulo, reforco do Palmeiras/Flamengo).
+- Ganham: recordes historicos e rankings entre rivais grandes (PAL x FLA, 'so um time fez'). Perdem: financas/regulamento e noticia disciplinar.
+- O gargalo continua no 1o segundo: 1,2 a 2,6 s de tempo medio nos piores, skip de 80-87% no IG. Os videos so de motion graphics seguram menos que o Botafogo com imagem real (7,3 s), que segue o melhor tempo com alto volume.
+- Duracao 62 a 72 s: sem diferenca clara entre os mais curtos e os mais longos; o assunto pesa mais.
+- Constancia funcionou: 12 posts no horario tiraram a conta do zero (alcance IG 0 -> 515).
+
+### Nicho esta semana (outliers vidIQ, Brasil, 07 a 21/12)
+- Corrida de barras (bar chart race) com narracao imediata: "jogos no ano do Mundial" (@atacanteclt, 219 mil, 99x a mediana).
+- Mapa/dado inesperado: clubes mais buscados no Google por estado em 2026 (@ge.pernambuco, 1,7 mi, 48x).
+- Retrospectiva provocativa: "Selecao NAO ideal: os piores jogadores do Brasileirao 2026" (@resenhadomb, 580 mil, 259x); "Big Six do Brasil" por criterios (@futexplicabr, 20 mil com 67 seguidores, 43x).
+- Identidade de torcida: "Torce pro Botafogo? Voce e raro" (@teo.explica, 115 mil, 20x); "Fla x Flu: quem e o maior?" em rounds (@ladoocultohistorias, 65 mil, 76x).
+- Nosso formato exato (motion graphics + voz): "O Palmeiras ganhou mais que 15 clubes da Serie A juntos" (@nagavetahoje, 27 mil com 0 seguidor, 16x). Fato provocativo + comparacao + pergunta que divide.
+- Padrao comum: a voz comeca no quadro 0 com uma afirmacao provocativa, nada de introducao.
+
+### Fazer mais
+- Abrir com AFIRMACAO PROVOCATIVA falada no quadro 0, dirigida ao torcedor ("Torce pro X? Entao...", "So um time...", "Seu time ganhou menos que..."). Capa e 1a frase iguais.
+- Rankings e recordes entre grandes rivais e "seu time vs os outros" (o que deu os 2 melhores).
+- Testar 2 videos em CORRIDA DE BARRAS / mapa animado esta semana (titulos por ano PAL x FLA, premiacao 2026 por clube).
+- Mercado da bola so de clube grande, com valor em destaque (Lucas Barbosa).
+### Parar
+- Noticia disciplinar/juridica pequena e financas de um clube so no 18h (Jorginho, Viveros, orcamento do Palmeiras). Se o dia nao tiver quente grande, o 18h vira atemporal provocativo.
+- Abrir com contexto (data, orgao, 'em 16/12 a Conmebol...'). O numero/fato vem antes.
+
+### Pautas para a semana de 2026-12-21 (Natal e virada; conferir cada numero em fonte)
+- Selecao NAO ideal do Brasileirao 2026 em numeros (piores medias/notas por posicao, fonte de estatistica publicada).
+- Corrida de barras: titulos brasileiros acumulados, Palmeiras x Flamengo x os outros (12 x 10).
+- Quanto cada clube ganhou em premiacao em 2026 (ranking; 'seu time ganhou menos que...').
+- Big Six do Brasil por criterios (titulos, receita, torcida Datafolha): quem fica fora?
+- Retrospectiva 2026 em 5 numeros (artilheiro, maior goleada, maior publico, campeoes) para 31/12.
+- Mercado: maiores contratacoes da janela de clube grande assim que houver anuncio oficial.
+
+### Ferramentas
+- vidIQ: 39 creditos apos o bonus diario de 21/12; a analise usou 20 (sobram 19). Estatistica de conta do TikTok no vidIQ "aguardando aprovacao da plataforma"; usar Windsor (total_followers_count) para seguidores.
+- desempenho.csv: metricas de 15 a 20/12 preenchidas, com ID do TikTok e do Reel na observacao.
+
 ## Semana 2 (2026-12-07 a 2026-12-13), analise de 2026-12-14
 Fontes: Windsor.ai (posts e conta TikTok e Instagram). vidIQ sem creditos: analytics e busca de outliers do nicho NAO rodaram.
 
