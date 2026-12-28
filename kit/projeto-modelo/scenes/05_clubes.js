@@ -40,6 +40,8 @@
     'TP Mazembe':    ['TPM', '#111111', '#FFFFFF', '#FFFFFF'],
     'Raja Casablanca': ['RCA', '#00853F', '#FFFFFF', '#FFFFFF'],
     'Estudiantes':   ['EST', '#E30613', '#FFFFFF', '#FFFFFF'],
+    'Novorizontino': ['NOV', '#F7D117', '#111111', '#111111'],
+    'Vila Nova':     ['VIL', '#D50000', '#FFFFFF', '#FFFFFF'],
   };
   const ALIAS = { Inter: 'Internacional', Galo: 'Atlético-MG', Athletico: 'Athletico-PR', 'Red Bull Bragantino': 'Bragantino', Timão: 'Corinthians', Mazembe: 'TP Mazembe', Raja: 'Raja Casablanca', Sundowns: 'Mamelodi Sundowns' };
   const bySigla = Object.fromEntries(Object.entries(CLUBES).map(([n, v]) => [v[0], n]));
