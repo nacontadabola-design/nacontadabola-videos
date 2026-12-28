@@ -14,9 +14,13 @@
     "tiktok": "ed8963be-1d8b-49ab-a69d-6b1112129e85"
    },
    "publishAt": "2026-12-28T12:00:00-03:00",
-   "tiktok": "agendado",
-   "instagram": "agendado",
-   "observacao": "Goal 13/11/2022 (tabela por edicao), Guinness (Washington 34 em 2004 bateu 31 de Dimba) e DCI 2020/2022: Washington CAP 34 (vice), Dimba GOI 31, Edmundo VAS 29 (1997), Guilherme CAM 28 (1999), Gabigol FLA 25 (2019). CBF e A Tarde 03/12/2026: Pedro e Viveros 21. Evitado: Renaldo 30 (2003, so Goal) e Luis Fabiano 29 (so Goal), por isso sem 'top 5' nem 'quem chegou mais perto'; Reinaldo 28 (1977, so DCI). Sem imagens reais: bancos bloqueados (403). verify.py: 3 cues de audio 23-37 ms (limite do detector)."
+   "tiktok": "publicado",
+   "instagram": "publicado",
+   "observacao": "Goal 13/11/2022 (tabela por edicao), Guinness (Washington 34 em 2004 bateu 31 de Dimba) e DCI 2020/2022: Washington CAP 34 (vice), Dimba GOI 31, Edmundo VAS 29 (1997), Guilherme CAM 28 (1999), Gabigol FLA 25 (2019). CBF e A Tarde 03/12/2026: Pedro e Viveros 21. Evitado: Renaldo 30 (2003, so Goal) e Luis Fabiano 29 (so Goal), por isso sem 'top 5' nem 'quem chegou mais perto'; Reinaldo 28 (1977, so DCI). Sem imagens reais: bancos bloqueados (403). verify.py: 3 cues de audio 23-37 ms (limite do detector).",
+   "urls": {
+    "tiktok": "https://www.tiktok.com/@nacontadabola_/video/7724371631996521746",
+    "instagram": "https://www.instagram.com/reel/DhfyW0MBXXZ/"
+   }
   },
   {
    "slot": "18h",
