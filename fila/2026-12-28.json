@@ -1,0 +1,39 @@
+{
+ "data": "2026-12-28",
+ "videos": [
+  {
+   "slot": "12h",
+   "arquivo": "videos/2026-12-28-recorde-34-gols.mp4",
+   "uploadId": "f8160782-0fad-49c3-bc8a-5e87f34eebd1",
+   "legenda": "34 gols num Brasileirão só: o recorde é de Washington, pelo Athletico-PR, em 2004. E o time ainda terminou como vice.\nEle quebrou a marca de Dimba (Goiás, 31 gols em 2003). Outros craques que chegaram perto: Edmundo, 29 (Vasco, 1997), Guilherme, 28 (Atlético-MG, 1999) e Gabigol, 25 (Flamengo, 2019). Em 2026, Pedro (Flamengo) e Kevin Viveros (Athletico-PR) dividiram a artilharia com 21: 13 a menos que o recorde.\nAlguém ainda bate os 34? Comenta aí quem você acha.\nFontes: Goal, Guinness World Records, DCI, CBF e A Tarde. Arte: Na Conta da Bola.\n#brasileirao #futebolbrasileiro #athletico #artilheiro #recorde #flamengo",
+   "aprovado": "automatico",
+   "instagram_postId": "1c931571-2014-43ae-b195-faa28736ff46",
+   "postId": "1c931571-2014-43ae-b195-faa28736ff46",
+   "publicationIds": {
+    "instagram": "b9882fbe-54ec-4664-b980-2479949847ec",
+    "tiktok": "ed8963be-1d8b-49ab-a69d-6b1112129e85"
+   },
+   "publishAt": "2026-12-28T12:00:00-03:00",
+   "tiktok": "agendado",
+   "instagram": "agendado",
+   "observacao": "Goal 13/11/2022 (tabela por edicao), Guinness (Washington 34 em 2004 bateu 31 de Dimba) e DCI 2020/2022: Washington CAP 34 (vice), Dimba GOI 31, Edmundo VAS 29 (1997), Guilherme CAM 28 (1999), Gabigol FLA 25 (2019). CBF e A Tarde 03/12/2026: Pedro e Viveros 21. Evitado: Renaldo 30 (2003, so Goal) e Luis Fabiano 29 (so Goal), por isso sem 'top 5' nem 'quem chegou mais perto'; Reinaldo 28 (1977, so DCI). Sem imagens reais: bancos bloqueados (403). verify.py: 3 cues de audio 23-37 ms (limite do detector)."
+  },
+  {
+   "slot": "18h",
+   "arquivo": "videos/2026-12-28-mercado-19-reforcos.mp4",
+   "uploadId": "923acaa3-33bd-4e4e-b9fe-17283746f8ac",
+   "legenda": "Só 19 reforços anunciados pelos 20 clubes da Série A 2027, a um mês do Brasileirão. É o menor número desde 2022, quando a CBF criou as janelas (em 2025 eram 21 no mesmo período; em 2023, 81).\n13 clubes ainda estão no zero, entre eles Flamengo, Corinthians, Fluminense, Cruzeiro, Atlético-MG, Santos e Fortaleza. Corinthians, Santos e Fortaleza estão com transfer ban da Fifa. Novorizontino e Vila Nova têm 7 cada: 14 dos 19. Outras 33 negociações estão encaminhadas, como Lucas Barbosa no Palmeiras.\nE o seu time: já contratou ou ainda está no zero? Comenta aí.\nFontes: levantamento do ge até 28/12 (via Piauí Hoje e Agência Razão) e TV Sim. Arte: Na Conta da Bola.\n#mercadodabola #brasileirao #futebolbrasileiro #flamengo #corinthians #palmeiras",
+   "aprovado": "automatico",
+   "instagram_postId": "2ca8c2b4-ac9a-4234-8d7d-4cfb1bb257a0",
+   "postId": "2ca8c2b4-ac9a-4234-8d7d-4cfb1bb257a0",
+   "publicationIds": {
+    "instagram": "12bdffde-e03e-4fcd-8029-4b5a1ef5a6f7",
+    "tiktok": "cde70934-3c8e-4960-a278-ba5eb589ba32"
+   },
+   "publishAt": "2026-12-28T18:00:00-03:00",
+   "tiktok": "agendado",
+   "instagram": "agendado",
+   "observacao": "Quente: levantamento ge/Gato Mestre publicado 28/12 (Piaui Hoje 07:14, Agencia Razao 04:58): 19 contratacoes, 7 clubes com reforco (13 sem, 65%), 2025 21, 2023 81, menor desde as janelas de 2022, 33 encaminhadas, NOV 7 VIL 7. TV Sim 27/12: sem reforco CAM CRU FLA FLU COR FOR SAN; transfer ban COR SAN FOR. Inicio 27/01 (Piaui + Tribuna do Sertao). Evitado: valor de Lucas Barbosa (fontes divergem) e datas da janela (1 fonte). Selos novos NOV e VIL em 05_clubes.js. Sem imagens reais (bancos bloqueados)."
+  }
+ ]
+}
