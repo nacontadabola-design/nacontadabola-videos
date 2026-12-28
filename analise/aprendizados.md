@@ -1,5 +1,61 @@
 # Aprendizados do canal (atualizado toda segunda)
 
+## Semana 4 (2026-12-21 a 2026-12-27), analise de 2026-12-28
+Fontes: vidIQ (posts TikTok, Reels e conta IG, outliers do nicho 14 a 28/12) + Windsor.ai (tempo medio, tempo total assistido, novos seguidores e total de seguidores do TikTok).
+14 videos, todos no ar no horario (12h e 18h, TT + IG), narrados Kokoro, motion graphics sem imagem real. Atencao: os de 26 e 27/12 tem menos de 48 h; o ranking abaixo favorece os mais antigos.
+Obs.: o tempo medio do TikTok muda com o tempo (o Windsor hoje da 4,5 s para o Cruzeiro, que tinha 6,7 s em 21/12). As linhas de 15 a 20/12 do CSV foram atualizadas com os valores de hoje; comparar semanas pelo tempo ponderado abaixo.
+
+### Numeros da semana
+- TikTok: 2.512 views (media 179 por video; semana 3 recalculada hoje: 2.446, media 204), 50 curtidas, 1 comentario, 0 compartilhamento. Por mil views: 19,9 curtidas, 0,4 comentario, 0 compartilhamento. Tempo medio ponderado 7,9 s (semana 3 no mesmo criterio: 6,5 s). Melhor retencao media do canal ate hoje.
+- Instagram: 945 views nos Reels (media 68; semana 3: 697, media 58), 22 curtidas (23/mil), 0 comentario, 1 compartilhamento. Conta: 972 views e alcance de 763 contas (semana 3: 658 e 515). Tempo medio ponderado 9,5 s.
+- Seguidores: TikTok 3 -> 4 (+1 liquido; os videos trouxeram 4 novos). Instagram 1 -> 2 (+1).
+- Slots: TT 12h 188 x 18h 171 views por video; IG 76 x 59. O atemporal das 12h segue na frente pela 2a semana.
+- Monetizacao TikTok (10 mil seguidores + 100 mil views em 30 dias): 4 seguidores (0,04%); ~6.500 views nos ultimos 30 dias (6,5%). No ritmo de ~2.500/semana a janela fica em ~10-11 mil: precisa de ~10x mais views. O gargalo real e seguidor: 1,6 seguidor novo por mil views; nesse ritmo 10 mil seguidores exigiriam ~6 milhoes de views.
+
+### Melhores e piores
+- 1o: Supercopa FLA x PAL, '1 x 1, o desempate' (24/12 18h). TT 408 views, 8,5 s, 25 curtidas/mil. Unico 18h que ganhou dos 12h: rivalidade dos dois maiores + decisao marcada + placar na capa.
+- 2o: Maiores goleadas, '10 x 1' (26/12 12h). TT 257 em menos de 48 h, 6,0 s, 31 curtidas/mil; IG 152 views com 23,9% assistido (melhor Reel da semana). Quase empatado: Dinamite '190 gols' (25/12 12h, TT 254, 31/mil) e Libertadores '4 x 4' (23/12 12h, TT 222, 7,8 s, 36/mil, o unico comentario e 1 seguidor).
+- Pior: Vasco R$ 144 mi para 2027 (23/12 18h): TT 97 views, 2,7 s, 0 curtida; IG 33. Tambem fracos: Neymar renova (22/12 18h: TT 116, 3,6 s, 0 curtida; IG 3,5 s e 5% assistido, o pior Reel) e tecnicos portugueses (27/12 12h: TT 112, 0 curtida).
+
+### Conclusoes
+- Ganham de novo: recordes historicos com numero redondo e ranking/placar entre os dois maiores (12 x 10, 4 x 4, 1 x 1). Sao 3 das 4 melhores das duas ultimas semanas.
+- Perdem de novo: mercado e financas de UM clube (Vasco R$ 144 mi, Danilo, clubes mais valiosos 126, Palmeiras R$ 442 mi) e noticia sem debate (Neymar renova). Mercado so funcionou com Lucas Barbosa no Palmeiras (608 views acumuladas, 2 seguidores).
+- DURACAO pesa: videos de 62 a 66 s tiveram media de 252 views no TT; os de 68 a 74 s, 139 (quase metade). Parte e assunto, mas 3 dos 4 melhores da semana estao entre os mais curtos.
+- Comentario despencou: 1 comentario em 14 videos, mesmo com 'comenta ai' em todos. A pergunta aberta nao funciona; zero compartilhamento no TT.
+- Paulistao COR 31 x 27 PAL (27/12, estatico) fez 130 views; no mesmo dia o @futebolquemarca_ fez 120 mil com 'Campeoes paulistas: quem manda em SP?' em CORRIDA DE BARRAS. O assunto e o mesmo, o formato mudou o resultado. A corrida de barras recomendada na semana passada ainda nao foi testada.
+
+### Nicho esta semana (outliers vidIQ, Brasil, 14 a 28/12)
+- Corrida de barras de titulos domina: @placar.oculto 'Brasileirao + Copa do Brasil de 1937 a 2026: o Palmeiras terminou na frente' (284 mil, 86x a mediana); @futebolquemarca_ 'Campeoes paulistas: quem manda em SP?' (120 mil com 1,4 mil seguidores, 75x). Comecam com a pergunta na tela e o grafico ja andando no quadro 0, final com placar e 'palmeirense, escolhe...'.
+- Nosso formato (lista narrada sobre foto de estadio): @atacanteclt 'Piores publicos dos 4 grandes do Rio desde 2003' (108 mil, 37x). Dado de vergonha/zoeira entre rivais.
+- Coincidencias/padrao: '2020 = 2026, isso nao pode ser coincidencia' (@conselhoeleitoral, 101 mil, 25x).
+- Mercado em lista: 'Jogadores que ja tem clube novo para 2027' (168 mil, 56x); caso Yuri Alberto em opiniao (467 mil). Mercado funciona como LISTA de varios clubes, nao como conta de um clube so.
+- 'Big Six do Brasil' (@futexplicabr) segue rendendo com 72 seguidores (48x).
+
+### Fazer mais
+- CORRIDA DE BARRAS: no minimo 2 nesta semana (titulos nacionais acumulados; Paulistao antes do inicio em 9/1). Pergunta na capa e grafico andando no quadro 0.
+- Duracao alvo 61 a 66 s (cortar contexto, nao numero).
+- Placar entre rivais grandes na capa (X x Y) e recordes com numero redondo.
+- Pergunta final BINARIA e facil: 'Comenta 1 para Flamengo, 2 para Palmeiras' / 'Pele ou Neymar?'; trocar 'comenta ai' generico.
+- Pedido de seguir no meio do video ligado a continuacao ('segue que amanha sai a parte 2 / o desempate'): seguidor e o gargalo da monetizacao.
+### Parar
+- Mercado/financas de um clube so e renovacao/noticia sem debate no 18h. Sem quente grande, o 18h vira atemporal de rivalidade.
+- Videos acima de 68 s.
+- Pergunta aberta generica como unico CTA.
+
+### Pautas para a semana de 2026-12-28 (virada do ano; conferir cada numero em fonte)
+- Corrida de barras: titulos nacionais (Brasileirao + Copa do Brasil) acumulados, 'quem tem mais titulo nacional?'.
+- Corrida de barras: campeoes paulistas, 'quem manda em SP?' (Paulistao comeca 9/1).
+- Corrida de barras: Libertadores por pais, Brasil 26 x 25 Argentina, ano a ano.
+- Retrospectiva 2026 em numeros para 31/12 (campeao, artilheiros Pedro e Viveros 21, maior goleada, maior publico).
+- Piores (ou maiores) publicos dos grandes em 2026: zoeira entre rivais.
+- FLA x PAL no confronto geral (vitorias, gols) contando para a Supercopa de 24/1, com 'comenta 1 ou 2'.
+- Mercado em LISTA: 'quem ja tem clube novo para 2027' entre os grandes, so com anuncio oficial.
+
+### Ferramentas
+- vidIQ: 9 + 20 (bonus diario de 28/12) = 29 creditos; a analise usou 10 (sobram 19). Estatistica de conta do TikTok no vidIQ continua sem permissao (user.info.stats): so com nova autorizacao do Thiago; Windsor cobre seguidores.
+- Windsor TikTok: o dia 27/12 veio zerado na serie de conta (dado ainda nao consolidado); seguidores conferidos em 28/12 (4).
+- desempenho.csv: metricas de 21 a 27/12 preenchidas e de 15 a 20/12 atualizadas (acumulado em 28/12), com ID do TikTok e do Reel na observacao.
+
 ## Semana 3 (2026-12-14 a 2026-12-20), analise de 2026-12-21
 Fontes: vidIQ (posts TikTok e Reels IG, conta IG, outliers do nicho) + Windsor.ai (tempo medio, novos seguidores e total de seguidores do TikTok; o vidIQ ainda nao libera estatistica de conta do TikTok).
 Primeira semana com publicacao automatica: 12 videos, todos no ar no horario (15 a 20/12, 12h e 18h, TT + IG). Todos narrados (Kokoro), mas SEM imagem real (bancos de imagem bloqueados na rede da sessao).
