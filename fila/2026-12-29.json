@@ -1,0 +1,39 @@
+{
+ "data": "2026-12-29",
+ "videos": [
+  {
+   "slot": "12h",
+   "arquivo": "videos/2026-12-29-19x19-titulos-nacionais.mp4",
+   "uploadId": "2428775e-a1c1-4a7d-a9e3-178661f490c0",
+   "legenda": "19 x 19: Flamengo e Palmeiras estão empatados como maiores campeões nacionais do Brasil, somando Brasileirão, Copa do Brasil, Supercopa e Copa dos Campeões.\nFlamengo: 10 Brasileiros (com a Copa União de 1987), 5 Copas do Brasil, 3 Supercopas e 1 Copa dos Campeões. Palmeiras: 12 Brasileiros, 5 Copas do Brasil, 1 Supercopa e 1 Copa dos Campeões. Atrás vêm Corinthians (13), Cruzeiro (10), Santos (9) e São Paulo (8).\nO desempate vale na Supercopa, em 24 de janeiro: quem ganhar fica sozinho no topo, com 20.\nQuem leva? Comenta 1 para Flamengo, 2 para Palmeiras.\nFontes: Tribuna de Jundiaí e ABC do ABC (ranking de títulos nacionais), Imirante e Band. Arte: Na Conta da Bola.\n#flamengo #palmeiras #futebolbrasileiro #brasileirao #supercopa #copadobrasil",
+   "aprovado": "automatico",
+   "instagram_postId": "a937684f-06cb-457e-bc24-85ee20fd478d",
+   "postId": "a937684f-06cb-457e-bc24-85ee20fd478d",
+   "publicationIds": {
+    "instagram": "55b0974e-7dc6-4e05-8b17-cdb7efd4cc03",
+    "tiktok": "b3f7cc9e-1b66-48d9-a179-bf57074cccd6"
+   },
+   "publishAt": "2026-12-29T12:00:00-03:00",
+   "tiktok": "agendado",
+   "instagram": "agendado",
+   "observacao": "Tribuna de Jundiai e ABC do ABC 21/11/2026 (FLA 19 = 10 BR + 5 CB + 3 SC + 1 Copa dos Campeoes; PAL 18 = 12 + 4 + 1 + 1; COR 13 CRU 10 SAN 9 SAO 8) e Tribuna 06/12/2026 (19 x 19 apos o penta da Copa do Brasil; Supercopa 24/01). Imirante 21/11 (PAL 12 x FLA 10 Brasileiros com 1987). Band 02/12/2025 (17 x 17 sem Copa dos Campeoes, consistente). Evitado: Gremio e Atletico-MG 7 (parcelas do CAM somam 6). Primeiro teste de BARRAS (item bars novo no 30_shots_narrado.js), nao e corrida ano a ano. Sem imagens reais: bancos bloqueados (403). verify.py: 2 slams com troca de imagem 6 quadros depois (entrada em chicote, limite do detector; conferido no quadro)."
+  },
+  {
+   "slot": "18h",
+   "arquivo": "videos/2026-12-29-gabigol-3-milhoes.mp4",
+   "uploadId": "b92f0cd8-406a-4a6b-b32e-01217d88c456",
+   "legenda": "R$ 3 milhões por mês: é o que o Santos vai pagar para manter Gabigol em 2027.\nCruzeiro e Santos encaminharam um novo empréstimo até o fim de 2027. Desta vez o Santos banca 100% do salário e das luvas (em 2026 os clubes dividiam a conta). O contrato com o Cruzeiro vai até o fim de 2028. Falta oficializar.\nEm 2026, pelo Santos, Gabigol fez 26 gols e deu 12 assistências em 53 jogos: o dobro dos 13 gols de 2025 no Cruzeiro.\nVale R$ 3 milhões por mês? Comenta 1 para vale, 2 para não vale.\nFontes: A Tarde, Terra/Jogada10, A Tribuna, O Tempo, CNN Brasil, Diário Celeste e Band. Arte: Na Conta da Bola.\n#gabigol #santos #cruzeiro #mercadodabola #futebolbrasileiro",
+   "aprovado": "automatico",
+   "instagram_postId": "cac6d323-088c-49ff-bcb2-29f5bbdff656",
+   "postId": "cac6d323-088c-49ff-bcb2-29f5bbdff656",
+   "publicationIds": {
+    "instagram": "4ce0c0d4-7028-4140-abac-fff49e9a46c3",
+    "tiktok": "591e59bc-370a-4ae8-9259-4b0bb9dbfd81"
+   },
+   "publishAt": "2026-12-29T18:00:00-03:00",
+   "tiktok": "agendado",
+   "instagram": "agendado",
+   "observacao": "Quente: acordo encaminhado em 28/12 (O Tempo, CNN, Terra/ge, A Tarde, Diario Celeste) e A Tribuna 29/12 06:55 ('mais de R$ 3 milhoes por mes'). ~R$ 3 mi/mes salario+luvas (A Tarde, Terra, A Tribuna); 100% pelo Santos; ate o fim de 2027; contrato CRU ate fim de 2028; 2026: 26 G 12 A 53 J (A Tarde, Terra, Diario; CNN diverge 52/11); 2025 CRU 13 gols (Band, Itatiaia, ABC, DGABC). Derivados 38, 36 mi (A Tarde: economia > R$ 35 mi), dobro. Evitado: clausula de compra 5 mi euros/60% (Terra diz sigilo). Nao oficializado: dito no video. Sem imagens reais. verify.py: 2 cues de audio ~38 ms (limite do detector)."
+  }
+ ]
+}
