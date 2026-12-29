@@ -14,9 +14,14 @@
     "tiktok": "b3f7cc9e-1b66-48d9-a179-bf57074cccd6"
    },
    "publishAt": "2026-12-29T12:00:00-03:00",
-   "tiktok": "agendado",
-   "instagram": "agendado",
-   "observacao": "Tribuna de Jundiai e ABC do ABC 21/11/2026 (FLA 19 = 10 BR + 5 CB + 3 SC + 1 Copa dos Campeoes; PAL 18 = 12 + 4 + 1 + 1; COR 13 CRU 10 SAN 9 SAO 8) e Tribuna 06/12/2026 (19 x 19 apos o penta da Copa do Brasil; Supercopa 24/01). Imirante 21/11 (PAL 12 x FLA 10 Brasileiros com 1987). Band 02/12/2025 (17 x 17 sem Copa dos Campeoes, consistente). Evitado: Gremio e Atletico-MG 7 (parcelas do CAM somam 6). Primeiro teste de BARRAS (item bars novo no 30_shots_narrado.js), nao e corrida ano a ano. Sem imagens reais: bancos bloqueados (403). verify.py: 2 slams com troca de imagem 6 quadros depois (entrada em chicote, limite do detector; conferido no quadro)."
+   "tiktok": "publicado",
+   "instagram": "publicado",
+   "observacao": "Tribuna de Jundiai e ABC do ABC 21/11/2026 (FLA 19 = 10 BR + 5 CB + 3 SC + 1 Copa dos Campeoes; PAL 18 = 12 + 4 + 1 + 1; COR 13 CRU 10 SAN 9 SAO 8) e Tribuna 06/12/2026 (19 x 19 apos o penta da Copa do Brasil; Supercopa 24/01). Imirante 21/11 (PAL 12 x FLA 10 Brasileiros com 1987). Band 02/12/2025 (17 x 17 sem Copa dos Campeoes, consistente). Evitado: Gremio e Atletico-MG 7 (parcelas do CAM somam 6). Primeiro teste de BARRAS (item bars novo no 30_shots_narrado.js), nao e corrida ano a ano. Sem imagens reais: bancos bloqueados (403). verify.py: 2 slams com troca de imagem 6 quadros depois (entrada em chicote, limite do detector; conferido no quadro).",
+   "links": {
+    "tiktok": "https://www.tiktok.com/@nacontadabola_/video/7724742939175439637",
+    "instagram": "https://www.instagram.com/reel/DhiXPqVwT-B/"
+   },
+   "conferido": "2026-12-29T12:12-03:00 (vidIQ: os dois destinos completed)"
   },
   {
    "slot": "18h",
