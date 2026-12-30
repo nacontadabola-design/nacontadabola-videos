@@ -1,0 +1,39 @@
+{
+ "data": "2026-12-30",
+ "videos": [
+  {
+   "slot": "12h",
+   "arquivo": "videos/2026-12-30-fabio-1400-jogos.mp4",
+   "uploadId": "631c47bc-f113-44d4-8700-063f0c2c13dc",
+   "legenda": "Mais de 1.400 jogos: ninguém na história do futebol jogou mais que Fábio, goleiro do Fluminense. Em 15 de dezembro ele entrou para o Guinness, o livro dos recordes.\nO recorde antigo era do inglês Peter Shilton, com 1.390 jogos. Fábio passou em agosto de 2025, no jogo 1.391, contra o América de Cali.\nForam 976 jogos pelo Cruzeiro (2005 a 2021), 150 pelo Vasco e a estreia em 1997, no União Bandeirante. Aos 46 anos, tem contrato até o fim de 2027, quando terá 47.\nEle chega a 1.500 jogos? Comenta 1 para sim, 2 para não.\nFontes: Correio Braziliense, O Hoje, Terra, Goal, ESPN e Soccerway. Arte: Na Conta da Bola.\n#fabio #fluminense #cruzeiro #recorde #guinness #futebolbrasileiro",
+   "aprovado": "automatico",
+   "instagram_postId": "e725e52e-2ceb-454a-89f5-17b9104f395e",
+   "postId": "e725e52e-2ceb-454a-89f5-17b9104f395e",
+   "publicationIds": {
+    "instagram": "64b17557-acf7-4781-bf5f-43b239c32343",
+    "tiktok": "dcb21606-af04-424e-b576-bdecbbf6d39d"
+   },
+   "publishAt": "2026-12-30T12:00:00-03:00",
+   "tiktok": "agendado",
+   "instagram": "agendado",
+   "observacao": "Atemporal/recorde. Guinness 15/12/2026 (Correio Braziliense, O Hoje, Terra). Total atual diverge (1.419 Correio/O Hoje x 1.468 Terra): video diz so 'mais de 1.400'. Shilton 1.390 e jogo 1.391 em 19/08/2025 x America de Cali (Goal, Soccerway). Cruzeiro 976, Vasco 150, Uniao Bandeirante 30/1997 (Goal, Soccerway, ESPN). Contrato ate fim de 2027, 47 anos (ESPN 02/01/2026). Evitados: jogos no Fluminense (234 a 324 conforme fonte), 27 titulos, numeros de CR7/Ceni (desatualizados). Sem imagens reais: bancos bloqueados (403). verify.py: 1 slam com mudanca 4 quadros antes (item entrando; conferido no quadro)."
+  },
+  {
+   "slot": "18h",
+   "arquivo": "videos/2026-12-30-andre-napoli-metade.mp4",
+   "uploadId": "3d6522fc-3324-4416-b0ff-46f75fbb2342",
+   "legenda": "R$ 66 milhões, mas só metade fica no Corinthians.\nO Corinthians acertou a venda do volante André ao Napoli por 11 milhões de euros (cerca de R$ 66 milhões). O clube fica com 5,5 milhões de euros (cerca de R$ 33 milhões); 40% vão para o jogador e 10% para o empresário.\nEm dezembro, André foi à Justiça do Trabalho e pediu a rescisão, alegando 5 meses sem depósito do FGTS. Antes disso, o Napoli oferecia 15 milhões de euros fixos; no pior cenário, o clube calculava receber só 2 milhões.\nAndré viajou para os exames na Itália. Falta assinar.\nO Corinthians fez bom negócio? Comenta 1 para sim, 2 para não.\nFontes: Gazeta Esportiva, Lance!, Terra e Meu Timão. Arte: Na Conta da Bola.\n#corinthians #napoli #mercadodabola #futebolbrasileiro #timao",
+   "aprovado": "automatico",
+   "instagram_postId": "c1f49ea3-0437-4ba9-ab37-ee7eccbf30c2",
+   "postId": "c1f49ea3-0437-4ba9-ab37-ee7eccbf30c2",
+   "publicationIds": {
+    "instagram": "0b86346d-ae17-422a-a808-0cf2f0e920f1",
+    "tiktok": "70af6d40-b7d0-4c97-9772-5473cfb9a99f"
+   },
+   "publishAt": "2026-12-30T18:00:00-03:00",
+   "tiktok": "agendado",
+   "instagram": "agendado",
+   "observacao": "Quente: venda acertada 27-29/12, embarque para exames em 29/12 21h (Meu Timao); sem assinatura ate 30/12 (dito no video). 11 mi euros/R$ 66 mi, 5,5 mi/R$ 33 mi ao COR, 40% jogador, 10% empresario (Gazeta, Lance!, Terra, Meu Timao, Identidade Corinthiana). Justica do Trabalho, 5 meses sem FGTS (Lance!). Oferta anterior 15 mi fixos (Gazeta, Meu Timao). Pior cenario 2 mi (Terra, Meu Timao, Identidade). 8 gols (todas). Selecao 2026 (Terra, Meu Timao). 5 temporadas (Gazeta; Meu Timao ate 2031). Evitados: idade (19/20/22), jogos (56/57), bonus de 2 mi. Selo novo do Napoli no 05_clubes.js. Sem imagens reais. verify.py: 2 cues de audio ~40 ms e 2 slams com item entrando antes (limite do detector)."
+  }
+ ]
+}
