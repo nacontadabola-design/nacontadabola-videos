@@ -33,16 +33,18 @@
       const wrap = box(col, { display: 'flex', flexDirection: 'column', gap: `${it.gap || 22}px`, width: '900px' });
       wrap._bars = [];
       it.bars.forEach(([club, v], i) => {
-        const info = window.clubInfo(club) || { cor1: '#888' };
+        const clubOk = !!window.clubInfo(club);
+        const info = window.clubInfo(club) || { cor1: (it.hi && it.hi.includes(club)) ? (light ? RED : Y) : (light ? GREEN : '#F2F2F2') };
         const dark = (h) => { const x = parseInt(h.slice(1), 16); return ((x >> 16) * 0.3 + ((x >> 8) & 255) * 0.59 + (x & 255) * 0.11) < 60; };
         let barCol = info.cor1; if (dark(barCol) && !light) barCol = '#F2F2F2';
         const row = box(wrap, { display: 'flex', alignItems: 'center', gap: '20px', height: `${it.h || 96}px` });
-        window.makeClub(row, club, { size: it.h || 96 });
+        if (clubOk) window.makeClub(row, club, { size: it.h || 96 });
+        else box(row, { fontSize: `${(it.h || 96) * 0.7}px`, color: light ? INK : '#fff', width: `${it.labelW || 190}px`, flexShrink: '0', whiteSpace: 'nowrap' }, 'display', club);
         const track = box(row, { flex: '1', height: `${(it.h || 96) * 0.62}px`, position: 'relative' });
         const bar = box(track, { position: 'absolute', left: '0', top: '0', height: '100%', width: '0px', background: barCol, borderRadius: '10px',
           border: dark(info.cor1) && light ? '0' : `3px solid ${light ? 'rgba(11,31,23,0.25)' : 'rgba(255,255,255,0.35)'}` });
         const num = box(row, { fontSize: `${(it.h || 96) * 0.82}px`, color: it.hi && it.hi.includes(club) ? (light ? RED : Y) : (light ? INK : '#fff'),
-          width: '130px', textAlign: 'right', flexShrink: '0', whiteSpace: 'nowrap' }, 'display', '0');
+          width: `${it.numW || 130}px`, textAlign: 'right', flexShrink: '0', whiteSpace: 'nowrap' }, 'display', '0');
         wrap._bars.push({ bar, num, v, full: (it.barW || 420) * v / max, i });
       });
       return wrap;
@@ -94,7 +96,7 @@
         items.forEach(({ it, el }, i) => {
           if (el._bars) el._bars.forEach((b) => {
             const p = D.still ? 1 : L.ease.outCubic(L.seg(u, 0.15 + b.i * (it.stagger || 0.08), 0.15 + b.i * (it.stagger || 0.08) + (it.grow || 1.0)));
-            b.bar.style.width = `${b.full * p}px`; b.num.textContent = String(Math.round(b.v * p));
+            b.bar.style.width = `${b.full * p}px`; b.num.textContent = Math.round(b.v * p).toLocaleString('pt-BR');
           });
           if (it.slam != null && D.still && it.slam < 0.1) { L.tf(el, { s: 1 + 0.03 * Math.sin(u * 7), o: 1 }); return; }
           if (it.slam != null) {
