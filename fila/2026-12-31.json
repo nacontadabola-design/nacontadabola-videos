@@ -14,9 +14,11 @@
     "tiktok": "3490f1da-7f02-4347-ab4b-d45c05356d95"
    },
    "publishAt": "2026-12-31T12:00:00-03:00",
-   "tiktok": "agendado",
-   "instagram": "agendado",
-   "observacao": "Atemporal/recorde. 1.011 gols em 380 jogos, 2,66 (Lance! 04/12, O Tempo 03/12, PortalR3 29/12, NetVasco 27/12 citando o X oficial do Brasileirao). Tabela por edicao 2006-2025 (CBF 13/02 e O Tempo 03/12, totais iguais): 2009 1.094, 2007 1.047, 2008 1.035, 2006 1.030, 2011 1.017, 2018 827. FLA 76, PAL 65, CRU 63 (Lance!, O Tempo, PortalR3); CHA 37 (Lance!); Pedro e Viveros 21 (todas). Evitados: medias de 2011/2007 (O Tempo diverge 0,01), Kaio Jorge (16 x 17). Sem imagens reais: bancos bloqueados (403). verify.py: 2 cues de audio ate 37 ms (limite do detector)."
+   "tiktok": "publicado",
+   "instagram": "publicado",
+   "observacao": "Atemporal/recorde. 1.011 gols em 380 jogos, 2,66 (Lance! 04/12, O Tempo 03/12, PortalR3 29/12, NetVasco 27/12 citando o X oficial do Brasileirao). Tabela por edicao 2006-2025 (CBF 13/02 e O Tempo 03/12, totais iguais): 2009 1.094, 2007 1.047, 2008 1.035, 2006 1.030, 2011 1.017, 2018 827. FLA 76, PAL 65, CRU 63 (Lance!, O Tempo, PortalR3); CHA 37 (Lance!); Pedro e Viveros 21 (todas). Evitados: medias de 2011/2007 (O Tempo diverge 0,01), Kaio Jorge (16 x 17). Sem imagens reais: bancos bloqueados (403). verify.py: 2 cues de audio ate 37 ms (limite do detector).",
+   "tiktok_url": "https://www.tiktok.com/@nacontadabola_/video/7725483244434607366",
+   "instagram_url": "https://www.instagram.com/reel/DhngUF7N0dP/"
   },
   {
    "slot": "18h",
