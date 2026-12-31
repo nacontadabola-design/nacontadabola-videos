@@ -1,0 +1,39 @@
+{
+ "data": "2026-12-31",
+ "videos": [
+  {
+   "slot": "12h",
+   "arquivo": "videos/2026-12-31-mil-gols-2026.mp4",
+   "uploadId": "6a0b281f-845f-4890-8e91-4430fc84f608",
+   "legenda": "1.011 gols: o Brasileirão 2026 passou dos mil gols pela primeira vez desde 2011.\nForam 1.011 gols em 380 jogos, média de 2,66 por jogo. Em 2011, foram 1.017. O recorde da era de 20 clubes é de 2009, com 1.094; 2026 ficou em 6º entre as 21 edições. O menor total foi em 2018: 827.\nMelhor ataque: Flamengo, com 76 gols (Palmeiras 65, Cruzeiro 63). Pior: Chapecoense, com 37. Artilheiros: Pedro e Kevin Viveros, 21 cada.\nO Brasileirão 2027 passa de mil gols de novo? Comenta 1 para sim, 2 para não.\nFontes: Lance!, O Tempo, CBF, PortalR3 e NetVasco (perfil oficial do Brasileirão). Arte: Na Conta da Bola.\n#brasileirao #futebolbrasileiro #flamengo #gols #estatistica #brasileirao2026",
+   "aprovado": "automatico",
+   "instagram_postId": "ff7da070-96f6-4192-818b-7132cc647c66",
+   "postId": "ff7da070-96f6-4192-818b-7132cc647c66",
+   "publicationIds": {
+    "instagram": "a5a4c516-71f5-4eeb-9462-b037ac68c8ec",
+    "tiktok": "3490f1da-7f02-4347-ab4b-d45c05356d95"
+   },
+   "publishAt": "2026-12-31T12:00:00-03:00",
+   "tiktok": "agendado",
+   "instagram": "agendado",
+   "observacao": "Atemporal/recorde. 1.011 gols em 380 jogos, 2,66 (Lance! 04/12, O Tempo 03/12, PortalR3 29/12, NetVasco 27/12 citando o X oficial do Brasileirao). Tabela por edicao 2006-2025 (CBF 13/02 e O Tempo 03/12, totais iguais): 2009 1.094, 2007 1.047, 2008 1.035, 2006 1.030, 2011 1.017, 2018 827. FLA 76, PAL 65, CRU 63 (Lance!, O Tempo, PortalR3); CHA 37 (Lance!); Pedro e Viveros 21 (todas). Evitados: medias de 2011/2007 (O Tempo diverge 0,01), Kaio Jorge (16 x 17). Sem imagens reais: bancos bloqueados (403). verify.py: 2 cues de audio ate 37 ms (limite do detector)."
+  },
+  {
+   "slot": "18h",
+   "arquivo": "videos/2026-12-31-fla-ou-pal-2026.mp4",
+   "uploadId": "96f50818-84de-4a72-94d3-77541b3d1e40",
+   "legenda": "2026 foi do Flamengo ou do Palmeiras?\nFlamengo: campeão brasileiro com 82 pontos (24 vitórias, 10 empates, 4 derrotas), a 3ª maior pontuação de um campeão com 20 clubes, atrás do Flamengo de 2019 (90) e do Atlético-MG de 2021 (84). Título garantido em 21/11, no 1 a 1 com o Palmeiras. Melhor ataque (76 gols) e Pedro artilheiro com 21, empatado com Viveros. Com o Carioca, 2 taças.\nPalmeiras: Libertadores (1 a 0 no Estudiantes, em Montevidéu; a 4ª do clube: 1999, 2020, 2021 e 2026) e Copa do Brasil (2 a 1 no Grêmio, 5º título). Com o Paulistão, 3 taças.\nPra você, 2026 foi de quem? Comenta 1 para Flamengo, 2 para Palmeiras.\nFontes: Exame, Flashscore, Lance!, Correio da Manhã, Diário do Rio, O Povo e Buenos Aires Herald. Arte: Na Conta da Bola.\n#flamengo #palmeiras #retrospectiva2026 #brasileirao #libertadores #futebolbrasileiro",
+   "aprovado": "automatico",
+   "instagram_postId": "d3ead78f-0ac7-41fe-8b16-8717c0cd0a6b",
+   "postId": "d3ead78f-0ac7-41fe-8b16-8717c0cd0a6b",
+   "publicationIds": {
+    "instagram": "a7bf515d-b1e7-4b10-a0ef-122d32b68e22",
+    "tiktok": "3c885066-fe0a-4201-8cde-76ee283a3130"
+   },
+   "publishAt": "2026-12-31T18:00:00-03:00",
+   "tiktok": "agendado",
+   "instagram": "agendado",
+   "observacao": "Quente do dia: retrospectiva (Exame 31/12 08h11 'Os campeoes do futebol brasileiro em 2026'); sem fato de mercado grande no 31/12 (Jardim na Argelia e de 25-28/12). FLA 82 pts 24V 10E 4D, 0x0 CHA na 38a (Flashscore, CBF, Exame, PortalR3); 3a maior pontuacao com 20 clubes (Flashscore + tabela Diario do Rio: 90 FLA 2019, 84 CAM 2021, 81 COR 2015 e PAL 2022). Titulo 21/11 1x1 no PAL, 36a rodada (Correio da Manha, Revista Oeste, CBF). Libertadores 1x0 Estudiantes no Centenario, 4o titulo 1999/2020/2021 (Buenos Aires Herald, IstoE, O Povo). CB 2x1 GRE em Brasilia, 5o (Exame, O Povo). Carioca FLA, Paulista PAL (Exame). Evitados: Derbi das Americas (O Povo conta 4 titulos do PAL), Supercopa COR 2x0 FLA, aproveitamento (4o melhor, PortalR3/CBF). Sem imagens reais. verify.py: TUDO OK."
+  }
+ ]
+}
