@@ -14,9 +14,14 @@
     "tiktok": "c40aa7f1-f63c-45e4-8195-72061ad076c3"
    },
    "publishAt": "2027-01-01T12:00:00-03:00",
-   "tiktok": "agendado",
-   "instagram": "agendado",
-   "observacao": "Atemporal com gancho do dia (Copinha comeca 2/1). Ranking: O Liberal/Estadao Conteudo 25/01/2026 e ABC do ABC 24/11/2026 (COR 11 ultima 2024, FLU INT SAO 5, FLA 4, CAM SAN 3, CRU PAL 2; PAL 2022 e 2023). 2027: 57a edicao, 128 times, 2 a 25/01 (BNews 22/12, Revista Oeste 30/12, Rio Times 15/12, TV Sim/CBF 01/01). Final 2026: CRU 2x1 SAO no Pacaembu, 9 vitorias em 9, 2o titulo (1o 2007), SAO campeao 2025 (Flashscore, CNN Brasil, Gazeta Esportiva). Sem imagens reais: bancos bloqueados (403). verify.py: imagem 14/15 no quadro do cue (o +6 bate no slam; o detector pegou o fade 4 quadros antes), audio 62/62."
+   "tiktok": "publicado",
+   "instagram": "publicado",
+   "observacao": "Atemporal com gancho do dia (Copinha comeca 2/1). Ranking: O Liberal/Estadao Conteudo 25/01/2026 e ABC do ABC 24/11/2026 (COR 11 ultima 2024, FLU INT SAO 5, FLA 4, CAM SAN 3, CRU PAL 2; PAL 2022 e 2023). 2027: 57a edicao, 128 times, 2 a 25/01 (BNews 22/12, Revista Oeste 30/12, Rio Times 15/12, TV Sim/CBF 01/01). Final 2026: CRU 2x1 SAO no Pacaembu, 9 vitorias em 9, 2o titulo (1o 2007), SAO campeao 2025 (Flashscore, CNN Brasil, Gazeta Esportiva). Sem imagens reais: bancos bloqueados (403). verify.py: imagem 14/15 no quadro do cue (o +6 bate no slam; o detector pegou o fade 4 quadros antes), audio 62/62.",
+   "links": {
+    "tiktok": "https://www.tiktok.com/@nacontadabola_/video/7725854958649724180",
+    "instagram": "https://www.instagram.com/reel/DhqE6kvAvZC/"
+   },
+   "conferido_em": "2027-01-01T12:12:00-03:00"
   },
   {
    "slot": "18h",
