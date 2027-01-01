@@ -1,0 +1,39 @@
+{
+ "data": "2027-01-01",
+ "videos": [
+  {
+   "slot": "12h",
+   "arquivo": "videos/2027-01-01-copinha-corinthians-11.mp4",
+   "uploadId": "c9e3b62a-c3be-455e-a40b-1381700a28f5",
+   "legenda": "11 Copinhas: ninguém ganhou mais a Copa São Paulo que o Corinthians.\nA 57ª Copinha começa amanhã, 2 de janeiro, com 128 times, e vai até 25 de janeiro. Atrás do Corinthians (11, a última em 2024) estão Fluminense, Internacional e São Paulo, com 5 cada. Flamengo tem 4; Atlético-MG e Santos, 3. O Palmeiras tem 2 (2022 e 2023). O atual campeão é o Cruzeiro, que venceu os 9 jogos em 2026 e bateu o São Paulo por 2 a 1 na final, no Pacaembu: seu 2º título (o 1º foi em 2007).\nO Corinthians chega ao 12º título? Comenta 1 para sim, 2 para não.\nFontes: O Liberal/Estadão Conteúdo, ABC do ABC, BNews, Revista Oeste, Flashscore, CNN Brasil e calendário CBF 2027. Arte: Na Conta da Bola.\n#copinha #corinthians #copasaopaulo #futebolbrasileiro #basedofutebol",
+   "aprovado": "automatico",
+   "instagram_postId": "a78dc025-1443-4388-a4b8-49fa8585f400",
+   "postId": "a78dc025-1443-4388-a4b8-49fa8585f400",
+   "publicationIds": {
+    "instagram": "3e1d33ab-8a56-4ca1-bc20-d4b77f2e60c6",
+    "tiktok": "c40aa7f1-f63c-45e4-8195-72061ad076c3"
+   },
+   "publishAt": "2027-01-01T12:00:00-03:00",
+   "tiktok": "agendado",
+   "instagram": "agendado",
+   "observacao": "Atemporal com gancho do dia (Copinha comeca 2/1). Ranking: O Liberal/Estadao Conteudo 25/01/2026 e ABC do ABC 24/11/2026 (COR 11 ultima 2024, FLU INT SAO 5, FLA 4, CAM SAN 3, CRU PAL 2; PAL 2022 e 2023). 2027: 57a edicao, 128 times, 2 a 25/01 (BNews 22/12, Revista Oeste 30/12, Rio Times 15/12, TV Sim/CBF 01/01). Final 2026: CRU 2x1 SAO no Pacaembu, 9 vitorias em 9, 2o titulo (1o 2007), SAO campeao 2025 (Flashscore, CNN Brasil, Gazeta Esportiva). Sem imagens reais: bancos bloqueados (403). verify.py: imagem 14/15 no quadro do cue (o +6 bate no slam; o detector pegou o fade 4 quadros antes), audio 62/62."
+  },
+  {
+   "slot": "18h",
+   "arquivo": "videos/2027-01-01-ganso-livre.mp4",
+   "uploadId": "9b3b857c-20e2-4727-bf32-bf76cb5c3512",
+   "legenda": "341 jogos e agora sem clube: o contrato de Paulo Henrique Ganso com o Fluminense terminou em 31/12.\nForam 8 temporadas (desde o início de 2019), 341 jogos, 30 gols e 37 assistências com a camisa 10. E 8 títulos: Libertadores 2023 (a primeira do Flu), Recopa 2024, Cariocas 2022 e 2023, Taças Guanabara 2022, 2023 e 2026 e Taça Rio 2020. Não houve acordo para renovar; segundo o 365Scores, o clube ofereceu redução de mais de 50% no salário. Aos 37 anos, ele diz que quer seguir jogando. O Santos, que o revelou, aparece como destino possível, mas nada foi acertado.\nO Ganso deveria voltar pro Santos? Comenta 1 para sim, 2 para não.\nFontes: 365Scores, Diário do Pará, O Rebate, DGRJ e Agenda do Poder. Arte: Na Conta da Bola.\n#ganso #fluminense #santos #mercadodabola #futebolbrasileiro",
+   "aprovado": "automatico",
+   "instagram_postId": "dc37d82e-bbdc-4ce6-8fd5-d8f0b1f30e37",
+   "postId": "dc37d82e-bbdc-4ce6-8fd5-d8f0b1f30e37",
+   "publicationIds": {
+    "instagram": "4f31b6dd-93ec-445c-91d6-5b918da84ccc",
+    "tiktok": "a812dfd9-f4ba-459b-a365-6450e851d153"
+   },
+   "publishAt": "2027-01-01T18:00:00-03:00",
+   "tiktok": "agendado",
+   "instagram": "agendado",
+   "observacao": "Quente: contrato do Ganso com o Fluminense terminou 31/12 e ele se despediu (365Scores 31/12, Agenda do Poder 31/12); saida anunciada pelo clube em 11/12. 341 J 30 G 37 A, 8 temporadas desde 2019, 37 anos, 8 titulos (365Scores 11/12, Diario do Para 11/12, O Rebate 14/12, DGRJ 15/12; DGRJ cita so 4 titulos principais). Reducao salarial >50% so no 365Scores (atribuida na tela). Santos so especulacao; Terra 'o que ainda afasta do acerto'. Evitados: 21o que mais jogou / 4o do seculo (fonte unica cada). Sem imagens reais. verify.py: imagem 20/20; audio 77/78 (1 pop a 34,6 ms no master, 0 ms no stem: limite do detector)."
+  }
+ ]
+}
