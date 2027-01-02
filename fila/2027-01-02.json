@@ -1,0 +1,39 @@
+{
+ "data": "2027-01-02",
+ "videos": [
+  {
+   "slot": "12h",
+   "arquivo": "videos/2027-01-02-libertadores-brasil-26.mp4",
+   "uploadId": "ff7629ca-5e58-44d5-a181-48156af86211",
+   "legenda": "26 x 25: o Brasil agora é o país com mais títulos da Libertadores.\nCom o tetra do Palmeiras (1 a 0 no Estudiantes, em Montevidéu, em 28/11), o Brasil chegou a 26 títulos, contra 25 da Argentina. Em 2025, o 4º título do Flamengo tinha empatado a conta. Foram 8 títulos brasileiros seguidos, de 2019 a 2026, e Flamengo e Palmeiras ganharam 6 deles. Depois vêm Uruguai (8), Colômbia e Paraguai (3), Chile e Equador (1). O último título argentino foi do River Plate, em 2018. Desde 2001, o Brasil venceu 15 das 26 edições. Mas o maior campeão ainda é argentino: o Independiente, com 7.\nEm 2027 a Argentina empata de novo? Comenta 1 para sim, 2 para não.\nFontes: Estadão Conteúdo (O Liberal e Band), Flashscore, Revista Oeste e Jornal de Brasília. Arte: Na Conta da Bola.\n#libertadores #palmeiras #flamengo #futebolbrasileiro #brasilxargentina",
+   "aprovado": "automatico",
+   "instagram_postId": "d779a3a7-ecb4-406e-81ef-a0eca59d6ac4",
+   "postId": "d779a3a7-ecb4-406e-81ef-a0eca59d6ac4",
+   "publicationIds": {
+    "instagram": "22284529-173f-4cb7-bbac-6af4dff93d3e",
+    "tiktok": "5a73763b-5bbe-4a83-8cb9-80c3c0b30eb7"
+   },
+   "publishAt": "2027-01-02T12:00:00-03:00",
+   "tiktok": "agendado",
+   "instagram": "agendado",
+   "observacao": "Atemporal/recorde entre rivais (pais x pais). Todas as fontes de 28/11/2026: O Liberal e Band (Estadao Conteudo), Flashscore, Revista Oeste, Jornal de Brasilia. BRA 26 ARG 25 URU 8 COL PAR 3 CHI EQU 1 (todas); 25 x 25 em 2025 com o 4o do FLA; 8 seguidos 2019-2026; PAL 1x0 Estudiantes no Centenario; River 2018; 15 de 26 no seculo 21 (Oeste, confere com lista do JdB); Independiente 7. Evitado 'primeira vez a frente' (pela lista o Brasil liderou em 1962-64). Sem imagens reais: bancos bloqueados (403). verify.py: audio 61/62 (cut13 35,9 ms no master, 0 ms no stem: limite do detector); imagem 14/15 (slam do 7 aos 54,5 s: detector pegou a entrada da cena 6 quadros antes)."
+  },
+  {
+   "slot": "18h",
+   "arquivo": "videos/2027-01-02-lucas-moura-livre.mp4",
+   "uploadId": "cf44ca0d-f143-488c-9fe6-08f40d5cb758",
+   "legenda": "Lucas Moura está livre no mercado: o contrato com o São Paulo acabou em 31/12 e ele ficou fora da reapresentação deste sábado.\nSegundo o UOL, o clube quer um corte de mais de 50% no salário, num contrato de 2 anos com parte da remuneração ligada a desempenho e jogos. Os números caíram: 14 gols em 47 jogos em 2024, 5 em 26 em 2025 e 4 em 24 em 2026, ano em que ele fraturou duas costelas (março) e rompeu o tendão de Aquiles (maio), voltando só em outubro. Pelo Tricolor, ganhou a Copa do Brasil 2023 e a Supercopa 2024. Aos 34 anos, a prioridade dele é ficar no Morumbis.\nO São Paulo deve renovar com o Lucas? Comenta 1 para sim, 2 para não.\nFontes: Goal, UOL (via Correio Braziliense e Canal GOAT), ge (via SPFC.net). Arte: Na Conta da Bola.\n#saopaulofc #lucasmoura #mercadodabola #futebolbrasileiro #tricolor",
+   "aprovado": "automatico",
+   "instagram_postId": "9b5045b8-b6b5-4579-a458-f22e0c9c6b2a",
+   "postId": "9b5045b8-b6b5-4579-a458-f22e0c9c6b2a",
+   "publicationIds": {
+    "instagram": "7e439bcb-b010-4b67-8fe7-75f84df9e59c",
+    "tiktok": "eae83cb0-b79b-4647-98ed-77fa9a741ff0"
+   },
+   "publishAt": "2027-01-02T18:00:00-03:00",
+   "tiktok": "agendado",
+   "instagram": "agendado",
+   "observacao": "Quente: contrato terminou 31/12, fora da reapresentacao de 2/1 (SPFC.net 01/01 citando ge; Canal GOAT 02/01 citando ge e UOL). Corte >50% e 2 anos (UOL via Correio 28/12 e Canal GOAT). 2024 47J 14G, 2025 26J 5G, 2026 24J 4G, lesoes, titulos CB 2023 e Supercopa 2024, 34 anos (Goal 31/12; 2026 e idade tambem SPFC.net/GOAT). Evitados: salario R$ 2 mi (fonte unica), divida R$ 9 x 10 mi (divergem), total 116 J desde 2023 (uma agencia so), gols 2025 so no grafico/fala do Goal (GOAT diz 0; Goal tem os detalhes por ano). Sem imagens reais. verify.py: audio 68/68; imagem 16/17 (slam do 2024 aos 49,9 s, detector pegou o fade 4 quadros antes)."
+  }
+ ]
+}
